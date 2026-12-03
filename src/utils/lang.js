@@ -40,10 +40,18 @@ function detectBrowserLang() {
  * Also writes the detected language to localStorage on first visit.
  */
 export function getActiveLang() {
+  // 1. Explicit URL parameter (?lang=fr|en|de) for SEO & shareable links
+  const urlLang = new URLSearchParams(window.location.search).get('lang')?.toLowerCase()
+  if (urlLang && SUPPORTED.includes(urlLang)) {
+    localStorage.setItem(STORAGE_KEY, urlLang)
+    return urlLang
+  }
+
+  // 2. Stored user preference
   const stored = localStorage.getItem(STORAGE_KEY)
   if (stored && SUPPORTED.includes(stored)) return stored
 
-  // First visit: detect browser language and persist the choice
+  // 3. First visit: detect browser language and persist the choice
   const detected = detectBrowserLang()
   localStorage.setItem(STORAGE_KEY, detected)
   return detected

@@ -42,6 +42,7 @@ export function mountComponents(activePage = '') {
   // (Intl.DateTimeFormat reads document.documentElement.lang) and
   // assistive tech follow the user's language choice.
   document.documentElement.lang = getActiveLang()
+  injectHreflangLinks()
 
   // Navbar
   const navbarEl = document.createElement('div')
@@ -116,6 +117,26 @@ export function refreshFooter() {
  * Caches the site for repeat visits and poor connections.
  * Pages and JSON stay network-first, so content can't go stale.
  */
+function injectHreflangLinks() {
+  const canonical = document.head.querySelector('link[rel="canonical"]')?.getAttribute('href')
+  if (!canonical || document.head.querySelector('link[rel="alternate"][hreflang]')) return
+
+  const base = canonical.split('?')[0]
+  const entries = [
+    ['fr', base],
+    ['en', `${base}?lang=en`],
+    ['de', `${base}?lang=de`],
+    ['x-default', base],
+  ]
+  for (const [hreflang, href] of entries) {
+    const link = document.createElement('link')
+    link.rel = 'alternate'
+    link.hreflang = hreflang
+    link.href = href
+    document.head.appendChild(link)
+  }
+}
+
 function registerServiceWorker() {
   if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return
   const base = import.meta.env.BASE_URL || '/'

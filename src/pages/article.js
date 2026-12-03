@@ -45,12 +45,37 @@ async function loadArticle() {
       if (el && content) el.setAttribute(el.tagName === 'LINK' ? 'href' : 'content', content)
     }
     const pageUrl = new URL(`article.html?id=${encodeURIComponent(article.id)}`, window.location.href).href
+    const thumbAbs = article.thumbnail.startsWith('http')
+      ? article.thumbnail
+      : new URL(article.thumbnail.replace(/^\//, ''), 'https://pb2i-belfort.fr/').href
     setMeta('meta[property="og:image"]', article.thumbnail.startsWith('http') ? article.thumbnail : baseUrl + article.thumbnail.replace(/^\//, ''))
     setMeta('meta[property="og:title"]', `${article.title} — PB2I`)
     setMeta('meta[property="og:description"]', article.excerpt || '')
     setMeta('meta[name="description"]', article.excerpt || '')
     setMeta('meta[property="og:url"]', pageUrl)
     setMeta('link[rel="canonical"]', pageUrl)
+
+    // Inject Schema.org NewsArticle JSON-LD for rich search results
+    const ldScript = document.getElementById('pb2i-article-ld') || document.createElement('script')
+    ldScript.id = 'pb2i-article-ld'
+    ldScript.type = 'application/ld+json'
+    ldScript.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'NewsArticle',
+      headline: article.title,
+      description: article.excerpt || '',
+      datePublished: article.date,
+      image: [thumbAbs],
+      inLanguage: lang,
+      author: { '@type': 'Organization', name: article.author || 'PB2I' },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PB2I — Patrimoine Belfortain de l\'Industrie Informatique',
+        logo: { '@type': 'ImageObject', url: 'https://pb2i-belfort.fr/assets/logo.webp' }
+      },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': `https://pb2i-belfort.fr/article.html?id=${encodeURIComponent(article.id)}` }
+    })
+    if (!ldScript.parentNode) document.head.appendChild(ldScript)
 
     // Render header
     header.innerHTML = `
