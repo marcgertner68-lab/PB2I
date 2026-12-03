@@ -13,6 +13,7 @@
  */
 
 import { createNavbar, initNavbarInteractions } from './navbar.js'
+import { createBreadcrumb }                      from './breadcrumb.js'
 import { getActiveLang }                         from '../utils/lang.js'
 import { createFooter }                          from './footer.js'
 import { createVideoOverlay, initVideoOverlayClose } from './video.js'
@@ -25,6 +26,7 @@ export { initFadeIn }                            from './animations.js'
 export { renderLoadError }                       from './loadError.js'
 export { createArticleCard, formatArticleDate }  from './articleCard.js'
 export { initCarousel }                          from './carousel.js'
+export { initHeroDiaporama }                     from './heroDiaporama.js'
 
 /**
  * Injects navbar, footer, video overlay and machine details modal into the page,
@@ -46,6 +48,15 @@ export function mountComponents(activePage = '') {
   navbarEl.id = 'pb2i-navbar-wrapper'
   navbarEl.innerHTML = createNavbar(activePage)
   document.body.prepend(navbarEl)
+
+  // Breadcrumb (internal pages only)
+  const mainEl = document.getElementById('main-content')
+  if (mainEl && activePage && activePage !== 'home' && activePage !== 'index') {
+    const bcEl = document.createElement('div')
+    bcEl.id = 'pb2i-breadcrumb-wrapper'
+    bcEl.innerHTML = createBreadcrumb(activePage)
+    mainEl.prepend(bcEl)
+  }
 
   // Footer
   const footerEl = document.createElement('div')
@@ -86,6 +97,10 @@ export function refreshNavbar(activePage = '') {
   if (wrapper) {
     wrapper.innerHTML = createNavbar(activePage)
     initNavbarInteractions()
+  }
+  const bcWrapper = document.getElementById('pb2i-breadcrumb-wrapper')
+  if (bcWrapper) {
+    bcWrapper.innerHTML = createBreadcrumb(activePage)
   }
   refreshFooter()
 }

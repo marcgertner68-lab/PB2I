@@ -1,12 +1,113 @@
 {
   "articles": [
     {
+      "id": "journes-patrimoine-2026",
+      "title": "2026 European Heritage Days",
+      "excerpt": "Around 140 visitors welcomed for this new edition",
+      "date": "2026-09-20",
+      "author": "PB2I",
+      "authorAvatar": "/assets/og-image.webp",
+      "thumbnail": "/assets/images/2026/10/IMG-20260919-WA0014.webp",
+      "content": [
+        "This year's European Heritage Days were once again a great success, with around 140 visitors welcomed over two days! Our partnership with 'Fil en Fibre' also gave young visitors the chance to learn that telephones once had a cord and a rotary dial…",
+        "Discussions with visitors helped fill our October schedule of guided tours, which is already well booked with regular group visits from UTBM — making us optimistic about matching or even surpassing our 2025 annual attendance record in 2026.",
+        "A few photos from this event:",
+        {
+          "type": "image",
+          "src": "/assets/images/2026/10/IMG-20260919-WA0014.webp",
+          "caption": "2026 European Heritage Days",
+          "size": "wide"
+        }
+      ],
+      "images": [
+        "/assets/images/2026/10/IMG-20260919-WA0033.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0030.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0043.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0038.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0024.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0026.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0021.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0032.webp"
+      ],
+      "tags": [
+        "New",
+        "Exhibition",
+        "Visit",
+        "Heritage",
+        "2026",
+        "Fil en Fibre"
+      ]
+    },
+    {
+      "id": "activites-2eme-trimestre-2026",
+      "title": "Q2 2026 Activities",
+      "excerpt": "The Bull Angers site transfers its equipment to PB2I",
+      "date": "2026-06-30",
+      "author": "PB2I",
+      "authorAvatar": "/assets/og-image.webp",
+      "thumbnail": "/assets/images/2026/07/10000567151.webp",
+      "content": [
+        "An article published in L'Est Républicain on 10 April highlighted the General Meeting and the enthusiasm of the association's members.",
+        "Thursday 16 April: ACS Seniors Forum at FIAP Jean Monnet (Paris) with the Annual General Meeting, followed by a meal.",
+        "In May, we welcomed a group of visitors with reduced mobility — our location at Techn'hom makes access easy for everyone.",
+        "On Tuesday 9 June and Thursday 11 June, two trucks loaded with equipment from the Bull plant in Angers arrived in Belfort. An impressive number of diverse units filled the museum's collections and will now be sorted and showcased.",
+        "With our growing membership, we are able to resume restoring the TRAD80 to working order and plan a permanent exhibition tracing the evolution of microcomputers across the Mistral and Zenith ranges.",
+        "On Thursday 18 June, a group from England also took the opportunity to discover our collections.",
+        "Finally, we are already preparing for the 2026 European Heritage Days, hoping to surpass the record of 500 annual visitors set in 2025. In partnership with the association 'Fil en Fibre', we will also exhibit part of their collection tracing the evolution of telecommunications.",
+        "The Museum will open its doors on Saturday 19 September 2026 from 9 am to 12 pm and 2 pm to 6 pm, and on Sunday 20 September 2026 from 9 am to 12 pm and 2 pm to 6 pm.",
+        "4 live demonstrations per day: 9:30 am, 11:00 am, 2:00 pm and 4:00 pm."
+      ],
+      "images": [
+        "/assets/images/2026/04/20260509_154413.webp",
+        "/assets/images/2026/07/10000567151.webp"
+      ],
+      "tags": [
+        "New",
+        "Exhibition",
+        "Visit",
+        "Heritage",
+        "2026",
+        "Fil en Fibre"
+      ]
+    },
+    {
+      "id": "journees-patrimoine-septembre-2025",
+      "title": "Heritage Days & Activities — September 2025",
+      "excerpt": "2025 European Heritage Days and September 2025 updates at the PB2I Museum.",
+      "date": "2025-09-21",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2026/10/IMG-20260919-WA0033.webp",
+      "content": [
+        "Find below the documents from the 2025 Heritage Days and the September 2025 activity update."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Heritage Days 2025 (PDF)",
+          "url": "/assets/pdf/2025/09/JourneesPatrimoine2025.pdf"
+        },
+        {
+          "label": "Heritage Days 2025 — Programme (PDF)",
+          "url": "/assets/pdf/2025/09/JourPatrimoine2025.pdf"
+        },
+        {
+          "label": "September 2025 Update (PDF)",
+          "url": "/assets/pdf/2025/09/MajSept2025.pdf"
+        }
+      ],
+      "tags": [
+        "Heritage",
+        "Exhibition",
+        "2025"
+      ]
+    },
+    {
       "id": "journee-patrimoine-2024",
       "title": "2024 European Heritage Days",
       "excerpt": "The Bull and Punched-Card Data Processing Museum opens its doors for the 2024 European Heritage Days.",
       "date": "2024-09-21",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/CGCFE-1.webp",
       "content": [
         "For the 2024 European Heritage Days, the Bull and Punched-Card Data Processing Museum opens its doors on Saturday 21 September from 2 pm to 6 pm and on Sunday 22 September from 10 am to 12 noon and from 2 pm to 6 pm, at 5 rue Jacqueline Auriol, 90000 Belfort."
       ],
@@ -22,7 +123,7 @@
       "excerpt": "The Museum welcomes 75 students from the Belfort IUT computer science department.",
       "date": "2024-05-29",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/IUT-Belfort.webp",
       "content": [
         "On 29 and 31 May 2024, the Museum welcomes 75 students from the Belfort IUT computer science department.",
         "Three groups of engineering students will attend a presentation on the birth of computerised data processing through a punched-card data processing workshop (still in working order today)."
@@ -39,7 +140,7 @@
       "excerpt": "The Museum welcomes the volunteers of ACS PARIS (the national association of Bull retirees).",
       "date": "2024-05-24",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/CGCFE-2.webp",
       "content": [
         "On 24 May 2024, the Museum welcomes the volunteers of ACS PARIS (the national association of Bull retirees)."
       ],
@@ -55,7 +156,7 @@
       "excerpt": "A group from the canton of Jura in Switzerland visits the Museum.",
       "date": "2024-05-04",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/GroupeSuisse2.webp",
       "content": [
         "On 4 May 2024, a group from the canton of Jura in Switzerland visits the Museum. The 25 participants enjoy their visit."
       ],
@@ -66,12 +167,127 @@
       ]
     },
     {
+      "id": "cr-ag-2026",
+      "title": "2026 AGM Minutes",
+      "excerpt": "Minutes of the 2026 PB2I Annual General Meeting.",
+      "date": "2026-03-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Find below the official minutes of the 2026 PB2I Annual General Meeting."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Download 2026 AGM Minutes (PDF)",
+          "url": "/assets/pdf/2026/03/CR-AG2026.pdf"
+        }
+      ],
+      "tags": [
+        "AGM",
+        "Association",
+        "2026"
+      ]
+    },
+    {
+      "id": "prog-ag-2026",
+      "title": "2026 AGM Programme",
+      "excerpt": "Programme for the 2026 PB2I Annual General Meeting.",
+      "date": "2026-02-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Find below the programme for the 2026 PB2I Annual General Meeting."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Download 2026 AGM Programme (PDF)",
+          "url": "/assets/pdf/2026/02/AG2026-Prog.pdf"
+        }
+      ],
+      "tags": [
+        "AGM",
+        "Association",
+        "2026"
+      ]
+    },
+    {
+      "id": "cr-ag-2025",
+      "title": "2025 AGM Minutes",
+      "excerpt": "Minutes of the 2025 PB2I Annual General Meeting.",
+      "date": "2025-03-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Find below the official minutes of the 2025 PB2I Annual General Meeting."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Download 2025 AGM Minutes (PDF)",
+          "url": "/assets/pdf/2025/03/CR-AG2025.pdf"
+        }
+      ],
+      "tags": [
+        "AGM",
+        "Association",
+        "2025"
+      ]
+    },
+    {
+      "id": "prog-ag-2025",
+      "title": "2025 AGM Programme",
+      "excerpt": "Programme for the 2025 PB2I Annual General Meeting.",
+      "date": "2025-01-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Find below the programme for the 2025 PB2I Annual General Meeting."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Download 2025 AGM Programme (PDF)",
+          "url": "/assets/pdf/2025/01/AG2025-Prog.pdf"
+        }
+      ],
+      "tags": [
+        "AGM",
+        "Association",
+        "2025"
+      ]
+    },
+    {
+      "id": "ag-pb2i-2024",
+      "title": "PB2I 2024 AGM",
+      "excerpt": "Document from the 2024 PB2I Annual General Meeting.",
+      "date": "2024-04-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Find below the document from the 2024 PB2I Annual General Meeting."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Download PB2I 2024 AGM Document (PDF)",
+          "url": "/assets/pdf/2024/04/AG-PB2I-2024.pdf"
+        }
+      ],
+      "tags": [
+        "AGM",
+        "Association",
+        "2024"
+      ]
+    },
+    {
       "id": "ag-acs-pb2i-2024",
       "title": "ACS and PB2I Annual General Meeting",
       "excerpt": "Annual General Meeting of ACS and PB2I on 13 March 2024.",
       "date": "2024-03-13",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/og-image.webp",
       "content": [
         "The Annual General Meeting of ACS and PB2I was held on 13 March 2024."
       ],

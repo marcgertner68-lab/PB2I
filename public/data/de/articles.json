@@ -1,12 +1,113 @@
 {
   "articles": [
     {
+      "id": "journes-patrimoine-2026",
+      "title": "Tage des Kulturerbes 2026",
+      "excerpt": "Rund 140 Besucherinnen und Besucher bei dieser neuen Ausgabe empfangen",
+      "date": "2026-09-20",
+      "author": "PB2I",
+      "authorAvatar": "/assets/og-image.webp",
+      "thumbnail": "/assets/images/2026/10/IMG-20260919-WA0014.webp",
+      "content": [
+        "Die Tage des Kulturerbes waren auch in diesem Jahr ein voller Erfolg: Rund 140 Personen wurden an zwei Tagen empfangen! Die Partnerschaft mit ‚Fil en Fibre‘ ermöglichte es auch jungen Besucherinnen und Besuchern zu entdecken, dass ein Telefon lange Zeit ein Kabel und eine Wählscheibe hatte …",
+        "Die Gespräche mit den Gästen füllten unseren Terminkalender für geplante Führungen im Oktober, der bereits gut mit regelmäßigen Gruppenbesuchen der UTBM ausgelastet ist – wir sind zuversichtlich, den Besucherrekord von 2025 im Jahr 2026 zu erreichen oder sogar zu übertreffen.",
+        "Einige Fotos dieser Veranstaltung:",
+        {
+          "type": "image",
+          "src": "/assets/images/2026/10/IMG-20260919-WA0014.webp",
+          "caption": "Tage des Kulturerbes 2026",
+          "size": "wide"
+        }
+      ],
+      "images": [
+        "/assets/images/2026/10/IMG-20260919-WA0033.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0030.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0043.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0038.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0024.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0026.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0021.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0032.webp"
+      ],
+      "tags": [
+        "Neu",
+        "Ausstellung",
+        "Besuch",
+        "Kulturerbe",
+        "2026",
+        "Fil en Fibre"
+      ]
+    },
+    {
+      "id": "activites-2eme-trimestre-2026",
+      "title": "Aktivitäten des 2. Quartals 2026",
+      "excerpt": "Der Bull-Standort Angers übergibt sein Material an PB2I",
+      "date": "2026-06-30",
+      "author": "PB2I",
+      "authorAvatar": "/assets/og-image.webp",
+      "thumbnail": "/assets/images/2026/07/10000567151.webp",
+      "content": [
+        "Ein am 10. April in L'Est Républicain erschienener Artikel berichtete über die Mitgliederversammlung und die Dynamik der Vereinsmitglieder.",
+        "Donnerstag, 16. April: Forum der ACS Seniors im FIAP Jean Monnet (Paris) mit der jährlichen Mitgliederversammlung, gefolgt von einem gemeinsamen Essen.",
+        "Im Mai empfingen wir eine Gruppe von Menschen mit eingeschränkter Mobilität – unser Standort auf dem Techn'hom-Gelände bietet barrierefreien Zugang.",
+        "Am Dienstag, 9. Juni, und Donnerstag, 11. Juni, trafen zwei Lastwagen voller Geräte aus dem Bull-Werk in Angers in Belfort ein. Eine beeindruckende Zahl verschiedenster Einheiten bereichert nun die Museumssammlung und wird gesichtet und aufbereitet.",
+        "Dank der steigenden Mitgliederzahl können wir die Wiederinbetriebnahme der TRAD80 fortsetzen und über den Aufbau einer Dauerausstellung zur Entwicklung der Mikrocomputer der Reihen Mistral und Zenith nachdenken.",
+        "Am Donnerstag, 18. Juni, nutzte zudem eine englische Besuchergruppe die Gelegenheit, unsere Sammlungen zu entdecken.",
+        "Schließlich bereiten wir bereits die Tage des Kulturerbes 2026 vor und hoffen, den Rekord von 500 Besucherinnen und Besuchern aus dem Jahr 2025 zu übertreffen. In Partnerschaft mit dem Verein ‚Fil en Fibre‘ zeigen wir zudem einen Teil ihrer Sammlung zur Entwicklung der Telekommunikation.",
+        "Das Museum öffnet seine Türen am Samstag, 19. September 2026 von 9 bis 12 Uhr und 14 bis 18 Uhr sowie am Sonntag, 20. September 2026 von 9 bis 12 Uhr und 14 bis 18 Uhr.",
+        "4 Vorführungen pro Tag: 9:30 Uhr, 11:00 Uhr, 14:00 Uhr und 16:00 Uhr."
+      ],
+      "images": [
+        "/assets/images/2026/04/20260509_154413.webp",
+        "/assets/images/2026/07/10000567151.webp"
+      ],
+      "tags": [
+        "Neu",
+        "Ausstellung",
+        "Besuch",
+        "Kulturerbe",
+        "2026",
+        "Fil en Fibre"
+      ]
+    },
+    {
+      "id": "journees-patrimoine-septembre-2025",
+      "title": "Tage des Kulturerbes & Aktivitäten — September 2025",
+      "excerpt": "Tage des Kulturerbes 2025 und Neuigkeiten vom September 2025 im PB2I-Museum.",
+      "date": "2025-09-21",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2026/10/IMG-20260919-WA0033.webp",
+      "content": [
+        "Hier finden Sie die Dokumente zu den Tagen des Kulturerbes 2025 sowie das Aktivitäten-Update vom September 2025."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Tage des Kulturerbes 2025 (PDF)",
+          "url": "/assets/pdf/2025/09/JourneesPatrimoine2025.pdf"
+        },
+        {
+          "label": "Tage des Kulturerbes 2025 — Programm (PDF)",
+          "url": "/assets/pdf/2025/09/JourPatrimoine2025.pdf"
+        },
+        {
+          "label": "Update September 2025 (PDF)",
+          "url": "/assets/pdf/2025/09/MajSept2025.pdf"
+        }
+      ],
+      "tags": [
+        "Kulturerbe",
+        "Ausstellung",
+        "2025"
+      ]
+    },
+    {
       "id": "journee-patrimoine-2024",
       "title": "Tage des Kulturerbes 2024",
       "excerpt": "Das Museum für Bull und Lochkartentechnik öffnet seine Türen zu den Tagen des Kulturerbes 2024.",
       "date": "2024-09-21",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/CGCFE-1.webp",
       "content": [
         "Zu den Tagen des Kulturerbes 2024 öffnet das Museum für Bull und Lochkartentechnik seine Türen: am Samstag, dem 21. September, von 14 bis 18 Uhr und am Sonntag, dem 22. September, von 10 bis 12 Uhr und von 14 bis 18 Uhr, 5 rue Jacqueline Auriol, 90000 Belfort."
       ],
@@ -22,7 +123,7 @@
       "excerpt": "Das Museum empfängt 75 Studierende des IUT für Informatik in Belfort.",
       "date": "2024-05-29",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/IUT-Belfort.webp",
       "content": [
         "Am 29. und 31. Mai 2024 empfängt das Museum 75 Studierende des IUT für Informatik in Belfort.",
         "Drei Gruppen angehender Ingenieurinnen und Ingenieure erleben eine Präsentation über die Anfänge der maschinellen Datenverarbeitung anhand eines Lochkartensaals (der bis heute in Betrieb ist)."
@@ -39,7 +140,7 @@
       "excerpt": "Das Museum empfängt die Ehrenamtlichen der ACS PARIS (nationaler Verband der Bull-Ruheständler).",
       "date": "2024-05-24",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/CGCFE-2.webp",
       "content": [
         "Am 24. Mai 2024 empfängt das Museum die Ehrenamtlichen der ACS PARIS (nationaler Verband der Bull-Ruheständler)."
       ],
@@ -55,7 +156,7 @@
       "excerpt": "Eine Gruppe aus dem Schweizer Kanton Jura besucht das Museum.",
       "date": "2024-05-04",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/GroupeSuisse2.webp",
       "content": [
         "Am 4. Mai 2024 besucht eine Gruppe aus dem Schweizer Kanton Jura das Museum. Die 25 Teilnehmenden zeigen sich vom Besuch begeistert."
       ],
@@ -66,12 +167,127 @@
       ]
     },
     {
+      "id": "cr-ag-2026",
+      "title": "Protokoll MV 2026",
+      "excerpt": "Protokoll der Mitgliederversammlung 2026 von PB2I.",
+      "date": "2026-03-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Unten finden Sie das offizielle Protokoll der Mitgliederversammlung 2026 des Vereins PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Protokoll MV 2026 herunterladen (PDF)",
+          "url": "/assets/pdf/2026/03/CR-AG2026.pdf"
+        }
+      ],
+      "tags": [
+        "Mitgliederversammlung",
+        "Verein",
+        "2026"
+      ]
+    },
+    {
+      "id": "prog-ag-2026",
+      "title": "Programm MV 2026",
+      "excerpt": "Programm der Mitgliederversammlung 2026 von PB2I.",
+      "date": "2026-02-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Unten finden Sie das Programm der Mitgliederversammlung 2026 des Vereins PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Programm MV 2026 herunterladen (PDF)",
+          "url": "/assets/pdf/2026/02/AG2026-Prog.pdf"
+        }
+      ],
+      "tags": [
+        "Mitgliederversammlung",
+        "Verein",
+        "2026"
+      ]
+    },
+    {
+      "id": "cr-ag-2025",
+      "title": "Protokoll MV 2025",
+      "excerpt": "Protokoll der Mitgliederversammlung 2025 von PB2I.",
+      "date": "2025-03-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Unten finden Sie das offizielle Protokoll der Mitgliederversammlung 2025 des Vereins PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Protokoll MV 2025 herunterladen (PDF)",
+          "url": "/assets/pdf/2025/03/CR-AG2025.pdf"
+        }
+      ],
+      "tags": [
+        "Mitgliederversammlung",
+        "Verein",
+        "2025"
+      ]
+    },
+    {
+      "id": "prog-ag-2025",
+      "title": "Programm MV 2025",
+      "excerpt": "Programm der Mitgliederversammlung 2025 von PB2I.",
+      "date": "2025-01-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Unten finden Sie das Programm der Mitgliederversammlung 2025 des Vereins PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Programm MV 2025 herunterladen (PDF)",
+          "url": "/assets/pdf/2025/01/AG2025-Prog.pdf"
+        }
+      ],
+      "tags": [
+        "Mitgliederversammlung",
+        "Verein",
+        "2025"
+      ]
+    },
+    {
+      "id": "ag-pb2i-2024",
+      "title": "PB2I MV 2024",
+      "excerpt": "Dokument zur Mitgliederversammlung 2024 von PB2I.",
+      "date": "2024-04-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Unten finden Sie das Dokument zur Mitgliederversammlung 2024 des Vereins PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Dokument PB2I MV 2024 herunterladen (PDF)",
+          "url": "/assets/pdf/2024/04/AG-PB2I-2024.pdf"
+        }
+      ],
+      "tags": [
+        "Mitgliederversammlung",
+        "Verein",
+        "2024"
+      ]
+    },
+    {
       "id": "ag-acs-pb2i-2024",
       "title": "Mitgliederversammlung von ACS und PB2I",
       "excerpt": "Mitgliederversammlung von ACS und PB2I am 13. März 2024.",
       "date": "2024-03-13",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/og-image.webp",
       "content": [
         "Am 13. März 2024 fand die Mitgliederversammlung von ACS und PB2I statt."
       ],

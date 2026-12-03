@@ -1,21 +1,24 @@
 <!doctype html>
 <html lang="fr" data-page="index">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PB2I - Patrimoine Belfortain de l'Industrie Informatique</title>
 
-  <meta name="description" content="Patrimoine Belfortain de l'Industrie Informatique — Association dédiée à la préservation du patrimoine industriel informatique de Belfort." />
+  <meta name="description"
+    content="Patrimoine Belfortain de l'Industrie Informatique — Association dédiée à la préservation du patrimoine industriel informatique de Belfort." />
 
   <meta property="og:title" content="PB2I - Patrimoine Belfortain de l'Industrie Informatique" />
-  <meta property="og:description" content="Patrimoine Belfortain de l'Industrie Informatique — Association dédiée à la préservation du patrimoine industriel informatique de Belfort." />
+  <meta property="og:description"
+    content="Patrimoine Belfortain de l'Industrie Informatique — Association dédiée à la préservation du patrimoine industriel informatique de Belfort." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:url" content="https://pb2i-belfort.fr/" />
   <meta property="og:image" content="https://pb2i-belfort.fr/assets/og-image.webp" />
   <meta property="og:site_name" content="PB2I" />
   <link rel="canonical" href="https://pb2i-belfort.fr/" />
-    <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="author" content="Florian Gertner Kilian — https://wizyx.me" />
   <meta name="creator" content="Florian Gertner Kilian (Wizyx)" />
@@ -46,8 +49,17 @@
         "description": "Association et musée dédiés à la préservation du patrimoine industriel informatique et mécanographique de Bull à Belfort.",
         "url": "https://pb2i-belfort.fr/",
         "image": "https://pb2i-belfort.fr/assets/og-image.webp",
-        "telephone": "+33384212698",
+        "isAccessibleForFree": true,
+        "telephone": "+33671722495",
         "email": "pb2i.belfort@gmail.com",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Wednesday",
+            "opens": "09:00",
+            "closes": "12:00"
+          }
+        ],
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Techn'hom 2 – Bâtiment 9, 5 rue Jacqueline Auriol",
@@ -58,76 +70,108 @@
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 47.6327,
-          "longitude": 6.8517
+          "latitude": 47.641840,
+          "longitude": 6.842377
         }
       }
     ]
   }
   </script>
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-  
-  
+
+
   <script type="module" src="/src/pages/home.js"></script>
 </head>
+
 <body class="bg-white">
 
   <!-- Main Content (navbar injected before this) -->
   <main id="main-content" class="page-offset">
 
     <!-- ─── Section 1: Hero ─────────────────────────────────── -->
-    <section id="hero" class="bg-hero-gradient flex flex-col lg:flex-row gap-8 lg:gap-16 px-4 lg:px-36 py-10 lg:py-16 items-center overflow-hidden">
+    <section id="hero"
+      class="bg-hero-gradient flex flex-col lg:flex-row gap-8 lg:gap-16 px-4 lg:px-36 py-10 lg:py-16 items-center overflow-hidden">
       <!-- Left column: Headings & CTAs -->
       <div class="flex-1 min-w-0 w-full">
-        <h1 class="font-heading font-extrabold text-3xl lg:text-4xl text-gray-900 leading-tight mb-6" data-i18n="hero.title">
+        <h1 class="font-heading font-extrabold text-3xl lg:text-4xl text-gray-900 leading-tight mb-6"
+          data-i18n="hero.title">
           Patrimoine Belfortain de l'Industrie Informatique
         </h1>
-        <p class="text-muted text-sm leading-relaxed mb-8"  data-i18n="hero.description">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-        </p>
+        <div class="text-muted text-sm leading-relaxed mb-8 flex flex-col gap-3 text-justify" data-i18n="hero.description">
+          <p>Bienvenue sur le site de l’Association "Patrimoine Belfortain de l’Industrie Informatique" - PB2I.<br>
+            L'association vous propose de découvrir une histoire industrielle unique sur les lieux même de son
+            développement.<br>
+            Belfort a accueilli de 1960 à 1992 une aventure technologique rare.</p>
+          <p>Profitant d'un savoir faire déjà présent dans la région (textile, métallurgie, mécanique), la Compagnie des
+            machines Bull s'est installée et a développé d'abord des machines mécanographiques, ancêtres de notre
+            informatique, ensuite des périphériques (imprimantes et unités de stockage), jusqu'à des unités centrales
+            (ordinateurs de bureau).</p>
+          <p>Venez découvrir le seul atelier de mécanographie encore fonctionnel en France, comme une culture
+            d'entreprise et d'innovation forte qui fut celle de l'usine de Belfort et que nos membres actifs vous ferons
+            partagé avec passion et enthousiasme.</p>
+        </div>
         <div class="flex gap-4 items-center flex-wrap">
           <a href="#map-section" class="btn-primary" data-i18n="hero.cta_visit">Visiter le musée</a>
-          <a href="association.html" class="btn-outline bg-white border-gray-200 hover:border-primary text-gray-900" data-i18n="hero.cta_more">En savoir plus</a>
+          <a href="association.html" class="btn-outline bg-white border-gray-200 hover:border-primary text-gray-900"
+            data-i18n="hero.cta_more">En savoir plus</a>
         </div>
       </div>
-      
-      <!-- Right column: Overlapping Polaroid Cards (hidden on very small screens, visible sm+) -->
-      <div class="hidden sm:flex flex-1 justify-center items-center relative h-56 sm:h-64 lg:h-[280px] w-full max-w-sm lg:max-w-[450px] mx-auto overflow-hidden">
+
+      <!-- Right column: Overlapping Polaroid Cards Diaporama (hidden on very small screens, visible sm+) -->
+      <div id="hero-polaroids"
+        class="hidden sm:flex flex-1 justify-center items-center relative h-56 sm:h-64 lg:h-[280px] w-full max-w-sm lg:max-w-[450px] mx-auto overflow-hidden"
+        aria-label="Diaporama des collections PB2I" role="region">
         <!-- Polaroid Card 1 (Rotated, back) -->
-        <div class="absolute z-10 transform rotate-2 translate-x-2 sm:translate-x-4 lg:translate-x-8 -translate-y-2 card-polaroid w-40 sm:w-[210px] lg:w-[260px]">
+        <a id="hero-polaroid-1" href="collections/mecanographie.html"
+          class="absolute z-10 transform rotate-2 translate-x-2 sm:translate-x-4 lg:translate-x-8 -translate-y-2 card-polaroid w-40 sm:w-[210px] lg:w-[260px] hover:rotate-0 hover:scale-105 hover:z-30 group block no-underline"
+          title="Atelier mécanographique à cartes perforées">
           <div class="card-polaroid-img-wrap h-20 sm:h-[105px] lg:h-[130px]">
-            <img src="/assets/images/mecanographie.webp" alt="M&#xe9;canographie Bull" class="card-polaroid-img" fetchpriority="high">
+            <img src="/assets/images/mecanographie.webp" alt="Atelier mécanographique à cartes perforées"
+              class="card-polaroid-img" fetchpriority="high">
           </div>
-          <p class="card-polaroid-caption" data-i18n="hero.photo_caption_1">Atelier m&#xe9;canographique &#xe0; cartes perfor&#xe9;es</p>
-        </div>
+          <p class="card-polaroid-caption" data-i18n="hero.photo_caption_1">Atelier mécanographique à cartes perforées
+          </p>
+        </a>
         <!-- Polaroid Card 2 (Straight, front) -->
-        <div class="absolute z-20 -translate-x-2 sm:-translate-x-6 lg:-translate-x-10 translate-y-3 sm:translate-y-4 card-polaroid w-40 sm:w-[210px] lg:w-[260px]">
+        <a id="hero-polaroid-2" href="collections/musee.html"
+          class="absolute z-20 -translate-x-2 sm:-translate-x-6 lg:-translate-x-10 translate-y-3 sm:translate-y-4 card-polaroid w-40 sm:w-[210px] lg:w-[260px] hover:-rotate-1 hover:scale-105 hover:z-30 group block no-underline"
+          title="Exposition permanente dans nos locaux">
           <div class="card-polaroid-img-wrap h-20 sm:h-[105px] lg:h-[130px]">
-            <img src="/assets/images/musee.webp" alt="Exposition permanente" class="card-polaroid-img" fetchpriority="high">
+            <img src="/assets/images/musee.webp" alt="Exposition permanente dans nos locaux" class="card-polaroid-img"
+              fetchpriority="high">
           </div>
           <p class="card-polaroid-caption" data-i18n="hero.photo_caption_2">Exposition permanente dans nos locaux</p>
-        </div>
+        </a>
       </div>
     </section>
 
     <!-- ─── Section: Statistiques clés ──────────────────────── -->
-    <section id="key-stats" data-fade class="bg-white px-4 lg:px-36 py-6 border-b border-primary/10" aria-label="Chiffres clés">
+    <section id="key-stats" data-fade class="bg-white px-4 lg:px-36 py-6 border-b border-primary/10"
+      aria-label="Chiffres clés">
       <div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
         <div class="flex flex-col items-center">
-          <span class="font-heading font-bold text-2xl text-[var(--color-primary-text)]" data-i18n="stats.stat1_num">+500</span>
-          <span class="font-body text-[11px] sm:text-xs text-muted font-medium mt-0.5" data-i18n="stats.stat1_label">Visiteurs par an</span>
+          <span class="font-heading font-bold text-2xl text-[var(--color-primary-text)]"
+            data-i18n="stats.stat1_num">+500</span>
+          <span class="font-body text-[11px] sm:text-xs text-muted font-medium mt-0.5"
+            data-i18n="stats.stat1_label">Visiteurs par an</span>
         </div>
         <div class="flex flex-col items-center">
-          <span class="font-heading font-bold text-2xl text-[var(--color-primary-text)]" data-i18n="stats.stat2_num">70+</span>
-          <span class="font-body text-[11px] sm:text-xs text-muted font-medium mt-0.5" data-i18n="stats.stat2_label">Ans d'histoire</span>
+          <span class="font-heading font-bold text-2xl text-[var(--color-primary-text)]"
+            data-i18n="stats.stat2_num">+70</span>
+          <span class="font-body text-[11px] sm:text-xs text-muted font-medium mt-0.5" data-i18n="stats.stat2_label">Ans
+            d'histoire</span>
         </div>
         <div class="flex flex-col items-center">
-          <span class="font-heading font-bold text-2xl text-[var(--color-primary-text)]" data-i18n="stats.stat3_num">30+</span>
-          <span class="font-body text-[11px] sm:text-xs text-muted font-medium mt-0.5" data-i18n="stats.stat3_label">Machines uniques</span>
+          <span class="font-heading font-bold text-2xl text-[var(--color-primary-text)]"
+            data-i18n="stats.stat3_num">+30</span>
+          <span class="font-body text-[11px] sm:text-xs text-muted font-medium mt-0.5"
+            data-i18n="stats.stat3_label">Machines uniques</span>
         </div>
         <div class="flex flex-col items-center">
-          <span class="font-heading font-bold text-2xl text-[var(--color-primary-text)]" data-i18n="stats.stat4_num">100%</span>
-          <span class="font-body text-[11px] sm:text-xs text-muted font-medium mt-0.5" data-i18n="stats.stat4_label">Bénévoles</span>
+          <span class="font-heading font-bold text-2xl text-[var(--color-primary-text)]"
+            data-i18n="stats.stat4_num">100%</span>
+          <span class="font-body text-[11px] sm:text-xs text-muted font-medium mt-0.5"
+            data-i18n="stats.stat4_label">Gratuit et Bénévole</span>
         </div>
       </div>
     </section>
@@ -135,171 +179,126 @@
     <!-- ─── Section 2: Partners ─────────────────────────────── -->
     <section id="partners" data-fade class="border-primary/10 bg-white px-4 lg:px-36 py-8 border-b">
       <div class="flex flex-wrap items-center justify-center gap-12 lg:gap-16">
-        <img src="/assets/images/logo-federation-bull.webp" alt="Fédération des équipes Bull" class="h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" loading="lazy">
-        <img src="/assets/images/Logo Ville de Belfort.svg" alt="Ville de Belfort" class="h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" loading="lazy">
-        <img src="/assets/images/logo-territoire-belfort.webp" alt="Territoire de Belfort — Le Département" class="h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" loading="lazy">
-        <img src="/assets/images/logo-credit-mutuel.webp" alt="Crédit Mutuel" class="h-6 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" loading="lazy">
-        <img src="/assets/images/logo-tandem.webp" alt="Tandem Belfort" class="h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" loading="lazy">
+        <img src="/assets/images/logo-federation-bull.webp" alt="Fédération des équipes Bull"
+          class="h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100"
+          loading="lazy">
+        <img src="/assets/images/Logo Ville de Belfort.svg" alt="Ville de Belfort"
+          class="h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100"
+          loading="lazy">
+        <img src="/assets/images/logo-territoire-belfort.webp" alt="Territoire de Belfort — Le Département"
+          class="h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100"
+          loading="lazy">
+        <img src="/assets/images/logo-tandem.webp" alt="Tandem Belfort"
+          class="h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100"
+          loading="lazy">
       </div>
     </section>
 
     <!-- ─── Section 3: Notre Histoire ───────────────────────── -->
-    <section id="histoire" data-fade class="bg-white px-4 lg:px-36 py-12 lg:py-16 flex flex-col gap-8">
+    <section id="histoire" data-fade class="bg-white px-4 lg:px-36 pt-12 lg:pt-16 pb-4 lg:pb-6 flex flex-col gap-8">
       <h2 class="font-heading font-bold text-2xl lg:text-3xl text-gray-900 uppercase" data-i18n="history.title">
         Notre Histoire
       </h2>
-      <div class="text-muted text-sm leading-loose max-w-5xl flex flex-col gap-4"  data-i18n="history.body">
-        <p>Le patrimoine industriel informatique de Belfort est indissociable de la présence de la Compagnie des Machines Bull de 1950 à nos jours. PB2I retrace cette épopée qui a marqué le développement technologique et humain de la région.</p>
-        <p>À travers nos collections de machines à cartes perforées, d'imprimantes rapides et d'équipements de magnétographie, nous vous invitons à découvrir un pan unique de notre mémoire collective et industrielle.</p>
+      <div class="text-muted text-sm leading-loose max-w-5xl flex flex-col gap-4" data-i18n="history.body">
+        <p>Le patrimoine industriel informatique de Belfort est indissociable de la présence dans la ville de la Compagnie des
+          Machines Bull de 1960 à 1992. PB2I retrace cette épopée qui a marqué le développement technologique et
+          humain de notre territoire, ville, région et département.</p>
+        <p>À travers nos collections de machines mécanographiques à cartes perforées, de périphériques de stockage, d'imprimantes à impact ou 
+          magnétographique, comme de micro ordinateurs nous vous invitons à découvrir un pan unique de notre mémoire industrielle collective.</p>
       </div>
-      <div class="flex flex-col gap-8 items-center mt-6">
-        <div class="w-full max-w-xl rounded-2xl overflow-hidden shadow-md">
-          <img src="/assets/images/history-1.webp" alt="Machines historiques" class="w-full object-cover h-64 lg:h-80" loading="lazy" onerror="this.src='assets/images/placeholder.svg'">
+      <div class="flex flex-col gap-8 items-center mt-6 w-full">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-5xl">
+          <figure class="flex flex-col items-center gap-3">
+            <div class="w-full rounded-2xl overflow-hidden shadow-md bg-gray-50 flex items-center justify-center h-64 sm:h-72 lg:h-80 border border-gray-100">
+              <img src="/assets/images/history-1.webp" alt="Le site" class="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy" onerror="this.src='/assets/images/placeholder.svg'">
+            </div>
+            <figcaption class="text-black/50 text-xs mt-1 italic text-center" data-i18n="history.fig_site">Le site</figcaption>
+            <a href="site.html" class="btn-beige" data-i18n="history.cta">En savoir plus</a>
+          </figure>
+          <figure class="flex flex-col items-center gap-3">
+            <div class="w-full rounded-2xl overflow-hidden shadow-md bg-gray-50 flex items-center justify-center h-64 sm:h-72 lg:h-80 border border-gray-100">
+              <img src="/assets/images/Couverture La Sage de Bull Belfort.webp" alt="La saga" class="w-full h-full object-contain p-3 hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy" onerror="this.src='/assets/images/placeholder.svg'">
+            </div>
+            <figcaption class="text-black/50 text-xs mt-1 italic text-center" data-i18n="history.fig_saga">La saga</figcaption>
+            <a href="notre-histoire.html" class="btn-beige" data-i18n="history.cta">En savoir plus</a>
+          </figure>
+          <figure class="flex flex-col items-center gap-3">
+            <div class="w-full rounded-2xl overflow-hidden shadow-md bg-gray-50 flex items-center justify-center h-64 sm:h-72 lg:h-80 border border-gray-100">
+              <img src="/assets/images/cecilebabiole_mecanographie_2013_02.jpg" alt="La mécanographie" class="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy" onerror="this.src='/assets/images/placeholder.svg'">
+            </div>
+            <figcaption class="text-black/50 text-xs mt-1 italic text-center" data-i18n="history.fig_mecanographie">La mécanographie</figcaption>
+            <a href="collections/mecanographie.html" class="btn-beige" data-i18n="history.cta">En savoir plus</a>
+          </figure>
         </div>
-        <a href="notre-histoire.html" class="btn-beige" data-i18n="history.cta">En savoir plus</a>
       </div>
-      <div class="line-separator mt-8"></div>
+      <div class="line-separator mt-4 lg:mt-6"></div>
     </section>
 
-    <!-- ─── Section 4: Qui sommes-nous & Actualités ────────── -->
-    <section id="qui-sommes-nous" data-fade class="bg-white px-4 lg:px-36 py-12 lg:py-16 flex flex-col lg:flex-row gap-12 lg:gap-16 justify-between items-start">
-      <!-- Left: Who are we— description -->
-      <div class="flex-[1.2] flex flex-col gap-6 items-start w-full">
-        <h2 class="font-heading font-bold text-2xl lg:text-3xl text-gray-900 uppercase" data-i18n="whoarewe.title_section">
-          Qui sommes-nous ?
-        </h2>
-        <div class="text-muted text-sm leading-loose flex flex-col gap-4"  data-i18n="whoarewe.body">
-          <p>Notre groupe actif se compose de bénévoles assidus et de quelques sympathisants, au sein du Patrimoine Belfortain de l'Industrie Informatique. L'essentiel de notre activité porte sur la poursuite de travaux de maintien en condition des machines restaurées, le développement de démonstrations et la présentation de notre patrimoine industriel.</p>
-          <p>Nous disposons d'un atelier mécanographique à cartes perforées des années 1950, installé dans nos locaux en exposition permanente, animé par plusieurs techniciens, ainsi que d'une importante documentation d'entreprise archivée.</p>
-        </div>
-        <a href="association.html" class="btn-beige" data-i18n="whoarewe.cta">Découvrir l'association</a>
-      </div>
-      
-      <!-- Right: Latest News -->
-      <aside class="flex-1 w-full lg:max-w-[430px] bg-[var(--color-primary-50)] border border-primary/25 rounded-2xl p-6 shadow-md flex flex-col gap-6 self-stretch">
-        <h2 class="font-heading font-bold text-2xl text-[var(--color-primary-text)]" data-i18n="news.title">Dernières actualités</h2>
-        <div id="news-list" class="flex flex-col">
-          <!-- Dynamically populated by JS (Figma news cards) -->
-          <div class="skeleton h-20 rounded-lg"></div>
-          <div class="skeleton h-20 rounded-lg"></div>
-          <div class="skeleton h-20 rounded-lg"></div>
-        </div>
-        <div class="flex justify-end">
-          <a href="actualites.html" class="flex items-center gap-2 text-[var(--color-primary-text)] font-bold text-sm hover:opacity-80 transition-opacity">
-            <span data-i18n="ui.read_more">Lire plus</span>
-            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20" aria-hidden="true">
-              <path d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z"/>
-            </svg>
-          </a>
-        </div>
-      </aside>
-    </section>
-
-    <!-- ─── Section 5: Panorama Band ────────────────────────── -->
-    <section id="panorama" data-fade class="px-0 py-8 bg-white">
-      <div class="relative overflow-hidden w-full h-[320px] lg:h-[500px]" style="-webkit-mask-image: url('./assets/images/spacing-mask.svg'); -webkit-mask-size: 100% 100%; mask-image: url('./assets/images/spacing-mask.svg'); mask-size: 100% 100%;">
-        <img src="/assets/images/magnetographie.webp" alt="Vue panoramique" data-i18n-alt="ui.panorama_alt" class="absolute inset-0 w-full h-full object-cover" loading="lazy" width="900" height="664">
-      </div>
-    </section>
-
-    <!-- ─── Section 6: Collections ──────────────────────────── -->
-    <section id="collections" data-fade class="px-4 lg:px-36 py-12 lg:py-16 bg-white flex flex-col gap-10 items-center">
-      <h2 class="font-heading font-extrabold text-2xl lg:text-3xl text-gray-900 uppercase text-center" data-i18n="collections.title">
-        Les collections du musée
-      </h2>
-      
-      <!-- Carousel Wrapper -->
-      <div id="collections-carousel" class="relative w-full overflow-hidden py-2">
-        <div id="carousel-track" class="flex gap-6 transition-transform duration-500 ease-out">
-          
-          <!-- Card: Mécanographie -->
-          <div class="flex-[0_0_85%] sm:flex-[0_0_calc(45%-12px)] lg:flex-[0_0_calc(28%-16px)] min-w-0 card-image-wrap">
-            <a href="collections/mecanographie.html" class="card-carousel-item bg-beige block">
-              <div class="card-polaroid-img-wrap">
-                <img src="/assets/images/mecanographie.webp" alt="" class="card-polaroid-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/musee.webp'">
-              </div>
-              <p class="card-polaroid-caption font-semibold mt-2 text-center" data-i18n="navbar.mecanographie">Mécanographie</p>
-            </a>
-          </div>
-          
-          <!-- Card: Imprimantes / Impressions -->
-          <div class="flex-[0_0_85%] sm:flex-[0_0_calc(45%-12px)] lg:flex-[0_0_calc(28%-16px)] min-w-0 card-image-wrap">
-            <a href="collections/impressions.html" class="card-carousel-item bg-beige block">
-              <div class="card-polaroid-img-wrap">
-                <img src="/assets/images/imprimantes.webp" alt="" class="card-polaroid-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/musee.webp'">
-              </div>
-              <p class="card-polaroid-caption font-semibold mt-2 text-center" data-i18n="navbar.imprimantes">Impressions</p>
-            </a>
-          </div>
-
-          <!-- Card: Magnétographie -->
-          <div class="flex-[0_0_85%] sm:flex-[0_0_calc(45%-12px)] lg:flex-[0_0_calc(28%-16px)] min-w-0 card-image-wrap">
-            <a href="collections/magnetographie.html" class="card-carousel-item bg-beige block">
-              <div class="card-polaroid-img-wrap">
-                <img src="/assets/images/magnetographie.webp" alt="" class="card-polaroid-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/musee.webp'">
-              </div>
-              <p class="card-polaroid-caption font-semibold mt-2 text-center" data-i18n="navbar.magnetographie">Magnétographie</p>
-            </a>
-          </div>
-
-          <!-- Card: Nos collections -->
-          <div class="flex-[0_0_85%] sm:flex-[0_0_calc(45%-12px)] lg:flex-[0_0_calc(28%-16px)] min-w-0 card-image-wrap">
-            <a href="collections/musee.html" class="card-carousel-item bg-beige block">
-              <div class="card-polaroid-img-wrap">
-                <img src="/assets/images/musee.webp" alt="" class="card-polaroid-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/musee.webp'">
-              </div>
-              <p class="card-polaroid-caption font-semibold mt-2 text-center" data-i18n="navbar.collections">Nos collections</p>
-            </a>
-          </div>
-          
-        </div>
-
-        <!-- Dots -->
-        <div class="flex gap-2 justify-center mt-6" id="carousel-dots">
-          <button class="carousel-dot w-2 h-2 rounded-full transition-all duration-200" style="background:var(--color-primary);transform:scale(1.3)" aria-label="Slide 1"></button>
-          <button class="carousel-dot w-2 h-2 rounded-full transition-all duration-200" style="background:var(--color-primary-muted)" aria-label="Slide 2"></button>
-        </div>
-
-      </div>
-
-      <div class="line-separator mt-8"></div>
-    </section>
-
-    <!-- ─── Section 7: Comment s'y rendre (Map) ────────────── -->
-    <section id="map-section" data-fade class="bg-white px-4 lg:px-36 py-12 lg:py-16 flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
-      <div class="flex-1 w-full flex flex-col gap-6">
+    <!-- ─── Section 4: Comment s'y rendre (Map) ────────────── -->
+    <section id="map-section" data-fade
+      class="bg-white px-4 lg:px-24 xl:px-36 pt-6 lg:pt-8 pb-12 lg:pb-16 flex flex-col xl:flex-row items-start gap-8 lg:gap-12">
+      <div class="w-full xl:w-80 shrink-0 flex flex-col gap-6">
         <h2 class="font-heading font-bold text-2xl lg:text-3xl text-gray-900 uppercase" data-i18n="map.title">
           Comment s’y rendre
         </h2>
-        <div class="text-muted text-sm leading-loose flex flex-col gap-6" >
+        <div class="text-muted text-sm leading-loose flex flex-col gap-6">
           <div>
             <p class="font-bold text-gray-900 mb-2" data-i18n="contact.addr_label">Adresse :</p>
             <p>
-              ASSOCIATION PB2I<br>
+              PB2I<br>
               <strong>Techn’hom 2 – Bâtiment 9</strong><br>
-              <strong>5 rue Jacqueline AURIOL, 90000 BELFORT</strong>
+              <strong>5 rue Jacqueline Auriol 90000 BELFORT</strong>
             </p>
           </div>
           <div>
             <p class="font-bold text-gray-900 mb-2" data-i18n="contact.hours_label">Permanences :</p>
-            <p data-i18n="contact.hours">Mardi et jeudi matin de 9 h à 12 h. (Hors juillet / août)</p>
+            <p data-i18n="contact.hours">Mercredi matin de 9 h à 12 h (Hors juillet / août)<br>ou sur Rendez-Vous au 06 71 72 24 95 / 07 86 38 35 55</p>
           </div>
           <div>
             <p class="font-bold text-gray-900 mb-2" data-i18n="contact.access_label">Pour s’y rendre :</p>
             <p data-i18n="contact.access">Passer par l’avenue du Maréchal Juin<br>
-            Entrer dans le parking indiqué :<br>
-            GENERAL ELECTRIC – PARKING DU PERSONNEL</p>
+              Puis entrer dans le parking indiqué :<br>
+              Musée de la Mécanographie</p>
           </div>
         </div>
       </div>
-           
-      <div class="flex-1 w-full">
-        <div class="rounded-2xl overflow-hidden shadow-md" style="height:322px">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2692.6!2d6.8517!3d47.6327!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDfCsDM3JzU3LjciTiA2wrA1MScwNi4xIkU!5e0!3m2!1sfr!2sfr!4v1"
-            width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            title="Localisation PB2I — Techn'hom 2, Belfort"></iframe>
+
+      <!-- Right: Carte + Plan côte à côte -->
+      <div class="flex-1 w-full grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+        <!-- Carte Google Maps -->
+        <div class="flex flex-col">
+          <div class="rounded-2xl overflow-hidden shadow-md border border-gray-100" style="height:322px">
+            <iframe src="https://maps.google.com/maps?q=47.641840,6.842377&hl=fr&z=17&output=embed" width="100%" height="100%" style="border:0;"
+              allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="Localisation PB2I — Techn'hom 2, Belfort"></iframe>
+          </div>
+          <div class="mt-2 text-right">
+            <a href="https://maps.app.goo.gl/arXpd1182QjrJVmF9" target="_blank" rel="noopener noreferrer"
+              class="text-xs font-semibold text-[var(--color-primary-text)] hover:underline inline-flex items-center gap-1"
+              data-i18n="contact.open_maps">
+              Ouvrir dans Google Maps ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Plan Techn'hom -->
+        <div class="flex flex-col">
+          <div class="rounded-2xl overflow-hidden shadow-md border border-gray-100 bg-white flex items-center justify-center" style="height:322px">
+            <a href="/assets/images/Plan_Technome.webp" target="_blank" rel="noopener noreferrer" class="block w-full h-full p-2 group" title="Cliquer pour agrandir le plan">
+              <img src="/assets/images/Plan_Technome.webp" alt="Plan d'accès Techn'hom 2 — PB2I Bâtiment 9"
+                class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-200" loading="lazy">
+            </a>
+          </div>
+          <div class="mt-2 text-right">
+            <a href="/assets/images/Plan_Technome.webp" target="_blank" rel="noopener noreferrer"
+              class="text-xs font-semibold text-[var(--color-primary-text)] hover:underline inline-flex items-center gap-1"
+              data-i18n="contact.zoom_plan">
+              Agrandir le plan ↗
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -307,4 +306,5 @@
   </main>
 
 </body>
+
 </html>

@@ -1,8 +1,16 @@
 {
   "navbar": {
     "histoire": "Unsere Geschichte",
+    "frederik_bull": "Der Pionier",
+    "la_saga": "Die Saga",
+    "le_site": "Der Standort",
+    "federation_bull": "Die Föderation",
+    "entreprise_bull": "Das Unternehmen",
     "association": "Der Verein",
+    "nos_ambitions": "Unsere Ziele",
     "missions": "Unsere Missionen",
+    "notre_structure": "Unsere Struktur",
+    "notre_fonctionnement": "Unsere Arbeitsweise",
     "actualites": "Aktuelles",
     "technologies": "Technologien",
     "mecanographie": "Mechanographie",
@@ -29,12 +37,12 @@
   "stats": {
     "stat1_num": "+500",
     "stat1_label": "Besucher pro Jahr",
-    "stat2_num": "70+",
+    "stat2_num": "+70",
     "stat2_label": "Jahre Geschichte",
-    "stat3_num": "30+",
+    "stat3_num": "+30",
     "stat3_label": "Einzigartige Maschinen",
     "stat4_num": "100%",
-    "stat4_label": "Ehrenamtliche"
+    "stat4_label": "Kostenlos und ehrenamtlich"
   },
   "association": {
     "title": "Der Verein PB2I",
@@ -135,9 +143,11 @@
     "place_title": "Besuchen Sie uns vor Ort",
     "addr_label": "Adresse:",
     "hours_label": "Öffnungszeiten:",
-    "hours": "Dienstag- und Donnerstagvormittag von 9 bis 12 Uhr.<br>(Außer Juli / August)",
+    "hours": "Mittwochvormittag von 9 bis 12 Uhr (außer Juli / August)<br>oder nach Vereinbarung: +33 6 71 72 24 95 / +33 7 86 38 35 55",
     "access_label": "Anfahrt:",
-    "access": "Über die Avenue du Maréchal Juin fahren<br>In den ausgeschilderten Parkplatz einfahren:<br>GENERAL ELECTRIC<br>PARKING DU PERSONNEL"
+    "access": "Über die Avenue du Maréchal Juin fahren<br>Dann in den Parkplatz einfahren:<br>Musée de la Mécanographie",
+    "zoom_plan": "Lageplan vergrößern ↗",
+    "open_maps": "In Google Maps öffnen ↗"
   },
   "legal": {
     "title": "Impressum",
@@ -158,20 +168,25 @@
   },
   "hero": {
     "title": "Belforter Erbe der IT-Industrie",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+    "description": "<p>Willkommen auf der Website des Vereins „Belforter Erbe der IT-Industrie“ - PB2I.<br>Der Verein lädt Sie ein, eine einzigartige Industriegeschichte am Ort ihrer Entstehung zu entdecken.<br>Von 1960 bis 1992 erlebte Belfort ein außergewöhnliches technologisches Abenteuer.</p><p>Aufbauend auf dem bereits in der Region vorhandenen Fachwissen (Textil, Metallurgie, Mechanik) ließ sich die Compagnie des Machines Bull nieder und entwickelte zunächst Tabelliermaschinen – die Vorläufer unserer heutigen Informationstechnik –, später Peripheriegeräte (Drucker und Speichereinheiten) bis hin zu Zentraleinheiten (Desktop-Computern).</p><p>Entdecken Sie die einzige noch funktionsfähige Tabellierwerkstatt in Frankreich sowie eine starke Unternehmens- und Innovationskultur, die das Werk in Belfort auszeichnete und die unsere aktiven Mitglieder mit Leidenschaft und Begeisterung vermitteln.</p>",
     "cta_visit": "Das Museum besuchen",
     "cta_more": "Mehr erfahren",
     "photo_caption_1": "Lochkarten-Maschinensaal",
-    "photo_caption_2": "Dauerausstellung in unseren Räumen"
+    "photo_caption_2": "Dauerausstellung in unseren Räumen",
+    "photo_caption_3": "Druck- und Speichereinheiten",
+    "photo_caption_4": "Magnetografische Nicht-Schlagdrucker"
   },
   "history": {
     "title": "Unsere Geschichte",
-    "body": "<p>Das industrielle Computer-Erbe Belforts ist untrennbar mit der Präsenz der Compagnie des Machines Bull von 1950 bis heute verbunden. PB2I zeichnet diese Epoche nach, die die technologische und menschliche Entwicklung der Region geprägt hat.</p><p>Mit unseren Sammlungen von Lochkartenmaschinen, Schnelldruckern und Magnetografie-Anlagen laden wir Sie ein, ein einzigartiges Kapitel unseres kollektiven und industriellen Gedächtnisses zu entdecken.</p>",
-    "cta": "Mehr erfahren"
+    "body": "<p>Das industrielle Computer-Erbe Belforts ist untrennbar mit der Präsenz der Compagnie des Machines Bull in der Stadt von 1960 bis 1992 verbunden. PB2I zeichnet diese Epoche nach, die die technologische und menschliche Entwicklung unseres Gebiets, unserer Stadt, Region und unseres Departements geprägt hat.</p><p>Mit unseren Sammlungen von Lochkarten-Maschinen, Speicher-Peripheriegeräten, Schlag- oder magnetografischen Druckern sowie Mikrocomputern laden wir Sie ein, ein einzigartiges Kapitel unseres kollektiven industriellen Gedächtnisses zu entdecken.</p>",
+    "cta": "Mehr erfahren",
+    "fig_site": "Der Standort",
+    "fig_saga": "Die Saga",
+    "fig_mecanographie": "Die Mechanografie"
   },
   "whoarewe": {
     "title_section": "Wer sind wir?",
-    "body": "<p>Unsere aktive Gruppe besteht aus engagierten Ehrenamtlichen und einigen Unterstützern im Verein Patrimoine Belfortain de l'Industrie Informatique. Der Schwerpunkt unserer Arbeit liegt darauf, die restaurierten Maschinen betriebsfähig zu halten, Vorführungen zu entwickeln und unser industrielles Erbe zu präsentieren.</p><p>Wir verfügen über einen Lochkarten-Maschinensaal aus den 1950er Jahren, der in unseren Räumen als Dauerausstellung eingerichtet ist und von mehreren Technikern betreut wird, sowie über ein umfangreiches Archiv an Unternehmensdokumentation.</p>",
+    "body": "<p>Unsere aktive Gruppe besteht aus engagierten Ehrenamtlichen und einigen Unterstützern im Verein Patrimoine Belfortain de l'Industrie Informatique. Unsere Tätigkeit konzentriert sich darauf, die restaurierten Maschinen betriebsbereit zu halten, aktive und interaktive Vorführungen zu geben und unser industrielles Erbe zu präsentieren.</p><p>In unseren Räumen verfügen wir über einen voll funktionsfähigen Lochkarten-Maschinensaal aus den 1950er Jahren, eine Dauerausstellung von Druck- und Speicherperipheriegeräten, eine betriebsfähige Sammlung von Computern aus den 1960er bis 1980er Jahren sowie über ein umfangreiches Archiv an Unternehmensdokumentation (technische Dokumente, Fotos, Werbeanzeigen, Presseartikel usw.).</p>",
     "cta": "Den Verein entdecken"
   },
   "news": {
@@ -182,7 +197,8 @@
   },
   "collections": {
     "title": "Die Sammlungen des Museums",
-    "musee_caption": "PB2I-Museum"
+    "musee_caption": "PB2I-Museum",
+    "other_collections": "Unsere weiteren Sammlungen"
   },
   "actualites": {
     "title": "Aktuelles",
@@ -225,6 +241,7 @@
     "eyebrow": "Unsere Sammlungen",
     "title": "Drucker",
     "intro": "Diese Maschinen, die seit mehr als 40 Jahren ohne Unterbrechung in Belfort entwickelt und gebaut werden, haben die Grenzen der Druckgeschwindigkeit immer weiter verschoben. Man unterscheidet zwei Arten von Druckern:",
+    "impact_title": "Impact-Drucker",
     "tech_title": "Die beiden wichtigsten Impact-Drucker-Technologien",
     "tech_intro": "Die ersten Computerdrucker waren sogenannte Impact-Drucker: Ein Hammer schlug das Papier durch ein Farbband gegen ein erhabenes Schriftzeichen – ähnlich wie bei einer Schreibmaschine. Bull entwickelte in Belfort zwei wegweisende Technologien auf diesem Gebiet.",
     "tab_drum": "Trommeldrucker",
@@ -254,6 +271,11 @@
     "nonimpact_title": "Die Entwicklung der Non-Impact-Drucker in Belfort",
     "nonimpact_p1": "Ende der sechziger Jahre wurde die Hardware immer leistungsfähiger (Rechenleistung, Zugriffszeiten, Speicherkapazität …). Die Impact-Drucker, bei denen ein Hammer das Papier durch ein Farbband schlägt, hatten zwar beachtliche Geschwindigkeiten erreicht (bis zu 1200 Zeilen pro Minute), bildeten aber einen regelrechten Engpass am Ausgang der Computersysteme.",
     "nonimpact_p2": "Es galt, neue, schnellere und leisere Druckverfahren zu finden: die Geburtsstunde der sogenannten Non-Impact-Technologien. So wagte sich das Bull-Zentrum in Belfort mit Erfolg an die Erforschung und Entwicklung der Magnetografie – einer Technologie, die dem Standort über mehrere Jahrzehnte weltweites Ansehen einbringen sollte.",
+    "mag_title": "Magnetografie",
+    "products_title": "Die Produkte",
+    "flipbook_title": "Die Entwicklung der „Non-Impact“-Drucker bei Bull Belfort",
+    "book_eyebrow": "Zur Vertiefung...",
+    "book_section_title": "Gründungspublikation",
     "book_tag": "Manuskript",
     "book_title": "Gründungstext",
     "book_desc": "Diese als Invited Paper auf der Konferenz IEEE Intermag 1980 in Boston vorgestellte Veröffentlichung war die erste offizielle Publikation über die von Bull in Belfort entwickelte Magnetografie-Technologie. Ihr folgten zwischen 1980 und 2000 rund dreißig weitere Beiträge.",

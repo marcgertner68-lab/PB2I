@@ -59,7 +59,14 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--navbar-mob) + 1rem);
     -webkit-font-smoothing: antialiased;
+  }
+
+  @media (min-width: 1024px) {
+    html {
+      scroll-padding-top: calc(var(--navbar-h) + 1rem);
+    }
   }
 
   body {
@@ -256,15 +263,18 @@
 
   .card-polaroid {
     @apply bg-white p-3 rounded shadow-md flex flex-col gap-2 items-center w-full max-w-[391px] border border-gray-100;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
   }
   .card-polaroid-img-wrap {
     @apply w-full h-[173px] overflow-hidden relative;
   }
   .card-polaroid-img {
     @apply w-full h-full object-cover;
+    transition: opacity 0.4s ease-in-out;
   }
   .card-polaroid-caption {
     @apply font-heading text-[10px] font-medium text-[#252525] truncate max-w-full;
+    transition: opacity 0.3s ease-in-out;
   }
 
   .card-carousel-item {

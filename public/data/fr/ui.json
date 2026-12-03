@@ -1,8 +1,16 @@
 {
   "navbar": {
     "histoire": "Notre histoire",
+    "frederik_bull": "Le Pionnier",
+    "la_saga": "La Saga",
+    "le_site": "Le Site",
+    "federation_bull": "La Fédération",
+    "entreprise_bull": "L'entreprise",
     "association": "L'association",
+    "nos_ambitions": "Nos ambitions",
     "missions": "Nos missions",
+    "notre_structure": "Notre structure",
+    "notre_fonctionnement": "Notre fonctionnement",
     "actualites": "Actualités",
     "technologies": "Technologies",
     "mecanographie": "Mécanographie",
@@ -55,11 +63,39 @@
   "stats": {
     "stat1_num": "+500",
     "stat1_label": "Visiteurs par an",
-    "stat2_num": "70+",
+    "stat2_num": "+70",
     "stat2_label": "Ans d'histoire",
-    "stat3_num": "30+",
+    "stat3_num": "+30",
     "stat3_label": "Machines uniques",
     "stat4_num": "100%",
-    "stat4_label": "Bénévoles"
+    "stat4_label": "Gratuit et Bénévole"
+  },
+  "hero": {
+    "photo_caption_1": "Atelier mécanographique à cartes perforées",
+    "photo_caption_2": "Exposition permanente dans nos locaux",
+    "photo_caption_3": "Unités d'impression et de stockage",
+    "photo_caption_4": "Imprimantes non impact magnétographiques"
+  },
+  "history": {
+    "title": "Notre Histoire",
+    "body": "<p>Le patrimoine industriel informatique de Belfort est indissociable de la présence dans la ville de la Compagnie des Machines Bull de 1960 à 1992. PB2I retrace cette épopée qui a marqué le développement technologique et humain de notre territoire, ville, région et département.</p><p>À travers nos collections de machines mécanographiques à cartes perforées, de périphériques de stockage, d'imprimantes à impact ou magnétographique, comme de micro ordinateurs nous vous invitons à découvrir un pan unique de notre mémoire industrielle collective.</p>",
+    "cta": "En savoir plus",
+    "fig_site": "Le site",
+    "fig_saga": "La saga",
+    "fig_mecanographie": "La mécanographie"
+  },
+  "whoarewe": {
+    "title_section": "Qui sommes-nous ?",
+    "body": "<p>Notre groupe actif se compose de bénévoles assidus et de quelques sympathisants, au sein du Patrimoine Belfortain de l'Industrie Informatique. Notre activité porte sur le maintien en condition opérationnelle des machines restaurées, sur des démonstrations actives et interactives et la présentation du patrimoine industriel.</p><p>Dans nos locaux, nous disposons d'un atelier mécanographique à cartes perforées des années 1950 totalement fonctionnel, d'une exposition permanente de périphériques d'impressions et de stockage, d'une collection d'ordinateurs des années 1960 à 1980 animée, ainsi que d'une importante documentation d'entreprise archivée (documents techniques, photos, publicités, articles de presse, etc ...).</p>",
+    "cta": "Découvrir l'association"
+  },
+  "contact": {
+    "hours": "Mercredi matin de 9 h à 12 h (Hors juillet / août)<br>ou sur Rendez-Vous au 06 71 72 24 95 / 07 86 38 35 55",
+    "access": "Passer par l’avenue du Maréchal Juin<br>Puis entrer dans le parking indiqué :<br>Musée de la Mécanographie",
+    "zoom_plan": "Agrandir le plan ↗",
+    "open_maps": "Ouvrir dans Google Maps ↗"
+  },
+  "collections": {
+    "other_collections": "Nos autres collections"
   }
 }

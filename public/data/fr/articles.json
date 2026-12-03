@@ -7,7 +7,7 @@
       "date": "2026-09-20",
       "author": "PB2I",
       "authorAvatar": "/assets/og-image.webp",
-      "thumbnail": "/assets/og-image.webp",
+      "thumbnail": "/assets/images/2026/10/IMG-20260919-WA0014.webp",
       "content": [
         "Les Journées du Patrimoine  ont encore cette année remporté un franc succès. Environ 140 personnes reçues en 2 jours ! Le Partenariat avec ‘Fil en Fibre’ a permis aussi aux jeunes visiteurs d’apprendre qu’un téléphone avait pendant longtemps un fil et un cadran …",
         "Les échanges avec les visiteurs ont complété l’agenda des visites programmées en Octobre qui est déjà bien chargé avec des visites régulières de groupes en provenance de l’UTBM, ce qui nous rend optimiste pour atteindre voir dépasser le record de fréquentation sur l’année 2026.",
@@ -45,7 +45,7 @@
       "date": "2026-06-30",
       "author": "PB2I",
       "authorAvatar": "/assets/og-image.webp",
-      "thumbnail": "/assets/og-image.webp",
+      "thumbnail": "/assets/images/2026/07/10000567151.webp",
       "content": [
         "Un article paru dans l’Est Républicain le 10 Avril fait le relais de l’assemblée et du dynamisme de ses adhérents",
         "Le jeudi 16 avril: Forum de l’ACS Seniors au FIAP Jean Monnet (Paris) avec l’assemblée générale annuelle, suivi d’un repas",
@@ -71,12 +71,43 @@
       ]
     },
     {
+      "id": "journees-patrimoine-septembre-2025",
+      "title": "Journées du Patrimoine & Activités — Septembre 2025",
+      "excerpt": "Journées du Patrimoine 2025 et actualités de septembre 2025 au musée PB2I.",
+      "date": "2025-09-21",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2026/10/IMG-20260919-WA0033.webp",
+      "content": [
+        "Retrouvez les documents et comptes-rendus des Journées du Patrimoine 2025 ainsi que la mise à jour des activités de septembre 2025."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Journées du Patrimoine 2025 (PDF)",
+          "url": "/assets/pdf/2025/09/JourneesPatrimoine2025.pdf"
+        },
+        {
+          "label": "Journée du Patrimoine 2025 — Programme (PDF)",
+          "url": "/assets/pdf/2025/09/JourPatrimoine2025.pdf"
+        },
+        {
+          "label": "Mise à jour Septembre 2025 (PDF)",
+          "url": "/assets/pdf/2025/09/MajSept2025.pdf"
+        }
+      ],
+      "tags": [
+        "Patrimoine",
+        "Exposition",
+        "2025"
+      ]
+    },
+    {
       "id": "journee-patrimoine-2024",
       "title": "Journées du patrimoine 2024",
       "excerpt": "Le Musée Bull et de la Mécanographie ouvre ses portes pour les journées du patrimoine 2024.",
       "date": "2024-09-21",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/CGCFE-1.webp",
       "content": [
         "Le 21 Septembre 2024, journée du patrimoine 2024, le Musée Bull et de la Mécanographie ouvre ses portes le samedi 21 Septembre de 14h à 18h et le dimanche 22 Septembre de 10h à 12h et de 14h à 18h, 5 rue Jacqueline Auriol 90000 Belfort."
       ],
@@ -92,7 +123,7 @@
       "excerpt": "Le Musée accueille 75 élèves de l'IUT d'informatique de Belfort.",
       "date": "2024-05-29",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/IUT-Belfort.webp",
       "content": [
         "Les 29 et 31 Mai 2024, le Musée accueille 75 élèves de l'IUT d'informatique de Belfort.",
         "Ce sont 3 groupes d'élèves ingénieurs qui assisteront à la présentation de la naissance du traitement informatique des données via un atelier de Mécanographie (toujours en fonctionnement aujourd'hui)."
@@ -109,7 +140,7 @@
       "excerpt": "Le Musée accueille les bénévoles de l'ACS PARIS (Association nationale de retraités Bull).",
       "date": "2024-05-24",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/CGCFE-2.webp",
       "content": [
         "Le 24 mai 2024, le Musée accueille les bénévoles de l'ACS PARIS (Association nationale de retraités Bull)."
       ],
@@ -125,7 +156,7 @@
       "excerpt": "Un groupe du canton du Jura en Suisse visite le Musée.",
       "date": "2024-05-04",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/images/2024/06/GroupeSuisse2.webp",
       "content": [
         "Le 04 Mai 2024, un groupe du canton du Jura en Suisse visite le Musée. Les 25 participants apprécient la visite."
       ],
@@ -136,12 +167,127 @@
       ]
     },
     {
+      "id": "cr-ag-2026",
+      "title": "Compte-rendu AG 2026",
+      "excerpt": "Compte-rendu de l'Assemblée Générale 2026 de PB2I.",
+      "date": "2026-03-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Retrouvez ci-dessous le compte-rendu officiel de l'Assemblée Générale 2026 de l'association PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Télécharger le compte-rendu AG 2026 (PDF)",
+          "url": "/assets/pdf/2026/03/CR-AG2026.pdf"
+        }
+      ],
+      "tags": [
+        "AG",
+        "Association",
+        "2026"
+      ]
+    },
+    {
+      "id": "prog-ag-2026",
+      "title": "Programme AG 2026",
+      "excerpt": "Programme de l'Assemblée Générale 2026 de PB2I.",
+      "date": "2026-02-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Retrouvez ci-dessous le programme de l'Assemblée Générale 2026 de l'association PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Télécharger le programme AG 2026 (PDF)",
+          "url": "/assets/pdf/2026/02/AG2026-Prog.pdf"
+        }
+      ],
+      "tags": [
+        "AG",
+        "Association",
+        "2026"
+      ]
+    },
+    {
+      "id": "cr-ag-2025",
+      "title": "Compte-rendu AG 2025",
+      "excerpt": "Compte-rendu de l'Assemblée Générale 2025 de PB2I.",
+      "date": "2025-03-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Retrouvez ci-dessous le compte-rendu officiel de l'Assemblée Générale 2025 de l'association PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Télécharger le compte-rendu AG 2025 (PDF)",
+          "url": "/assets/pdf/2025/03/CR-AG2025.pdf"
+        }
+      ],
+      "tags": [
+        "AG",
+        "Association",
+        "2025"
+      ]
+    },
+    {
+      "id": "prog-ag-2025",
+      "title": "Programme AG 2025",
+      "excerpt": "Programme de l'Assemblée Générale 2025 de PB2I.",
+      "date": "2025-01-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Retrouvez ci-dessous le programme de l'Assemblée Générale 2025 de l'association PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Télécharger le programme AG 2025 (PDF)",
+          "url": "/assets/pdf/2025/01/AG2025-Prog.pdf"
+        }
+      ],
+      "tags": [
+        "AG",
+        "Association",
+        "2025"
+      ]
+    },
+    {
+      "id": "ag-pb2i-2024",
+      "title": "AG PB2I 2024",
+      "excerpt": "Document de l'Assemblée Générale 2024 de PB2I.",
+      "date": "2024-04-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/og-image.webp",
+      "content": [
+        "Retrouvez ci-dessous le document de l'Assemblée Générale 2024 de l'association PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Télécharger le document AG PB2I 2024 (PDF)",
+          "url": "/assets/pdf/2024/04/AG-PB2I-2024.pdf"
+        }
+      ],
+      "tags": [
+        "AG",
+        "Association",
+        "2024"
+      ]
+    },
+    {
       "id": "ag-acs-pb2i-2024",
       "title": "AG de ACS et PB2I",
       "excerpt": "Assemblée Générale de ACS et PB2I le 13 mars 2024.",
       "date": "2024-03-13",
       "author": "PB2I",
-      "thumbnail": "/assets/images/placeholder.svg",
+      "thumbnail": "/assets/og-image.webp",
       "content": [
         "Le 13 Mars 2024 s'est tenue l'Assemblée Générale de l'ACS et de PB2I."
       ],

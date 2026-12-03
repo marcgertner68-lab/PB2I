@@ -7,7 +7,7 @@ import '../style.css'
 import { getActiveLang, saveLang } from '../utils/lang.js'
 import { t } from '../utils/i18n.js'
 
-import { getLinks, getCollectionLinks } from '../utils/navLinks.js'
+import { getLinks, getHistoryLinks, getAssociationLinks, getCollectionLinks } from '../utils/navLinks.js'
 
 const BASE_URL = import.meta.env.BASE_URL || '/'
 export const logoUrl = `${BASE_URL}assets/logo.webp`
@@ -21,26 +21,68 @@ function flagSvg(lang) {
   return `<img src="${BASE_URL}assets/flags/${file}" alt="${lang.toUpperCase()} flag" width="20" height="14" style="border-radius:2px;flex-shrink:0;object-fit:cover;vertical-align:middle" aria-hidden="true">`
 }
 
+function renderDesktopDropdown(id, label, items, activePage, extraActiveKeys = []) {
+  const isActive = items.some(l => l.key === activePage) || extraActiveKeys.includes(activePage)
+  const menuItems = items.map(l => {
+    const isCurrent = activePage === l.key
+    const extAttrs = l.external ? ` target="_blank" rel="noopener noreferrer" aria-label="${l.label} (nouvel onglet)"` : ''
+    const extIcon = l.external ? ' <span class="text-xs opacity-60 ml-1" aria-hidden="true">↗</span>' : ''
+    return `<a href="${l.href}"${extAttrs}${isCurrent ? ' aria-current="page"' : ''} class="nav-dropdown-item${isCurrent ? ' font-bold text-[var(--color-primary-text)]' : ''}">${l.label}${extIcon}</a>`
+  }).join('')
+
+  return `
+      <div class="relative" data-nav-dropdown="${id}">
+        <button data-dropdown-toggle="${id}"
+          class="flex items-center gap-1 text-sm font-semibold text-body hover:text-black transition-colors cursor-pointer bg-transparent border-none relative navbar-link${isActive ? ' active' : ''}"
+          aria-haspopup="true" aria-expanded="false"
+          style="font-family:var(--font-body)">
+          ${label}
+          <svg data-dropdown-chevron="${id}" class="w-4 h-4 fill-body transition-transform duration-200 flex-shrink-0" viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/>
+          </svg>
+        </button>
+        <div data-dropdown-menu="${id}"
+          class="absolute top-[calc(100%+14px)] left-0 bg-white rounded-xl shadow-2xl min-w-56 z-10 opacity-0 pointer-events-none -translate-y-2 transition-all duration-200 overflow-hidden"
+          role="menu">
+          ${menuItems}
+        </div>
+      </div>`
+}
+
+function renderMobileSubmenu(id, label, items) {
+  const subLinks = items.map(l => {
+    const extAttrs = l.external ? ` target="_blank" rel="noopener noreferrer" aria-label="${l.label} (nouvel onglet)"` : ''
+    const extIcon = l.external ? ' <span class="text-xs opacity-70 ml-1" aria-hidden="true">↗</span>' : ''
+    return `<a href="${l.href}"${extAttrs} class="block py-2 pl-4 text-base text-body/80 border-b border-black/10 hover:text-black transition-colors">${l.label}${extIcon}</a>`
+  }).join('')
+
+  return `
+    <button data-mob-toggle="${id}"
+      class="flex items-center justify-between w-full py-3 text-base font-semibold text-body border-b border-black/10 bg-transparent border-l-0 border-r-0 border-t-0 cursor-pointer text-left"
+      style="font-family:var(--font-body)">
+      ${label}
+      <svg data-mob-chevron="${id}" class="w-4.5 h-4.5 fill-body transition-transform duration-200" viewBox="0 0 20 20" aria-hidden="true">
+        <path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/>
+      </svg>
+    </button>
+    <div data-mob-sub="${id}" class="hidden flex-col pl-4">
+      ${subLinks}
+    </div>`
+}
+
 // ── HTML ─────────────────────────────────────────────────────
 export function createNavbar(activePage = '') {
   const links = getLinks(BASE_URL)
+  const historyLinks = getHistoryLinks(BASE_URL)
+  const associationLinks = getAssociationLinks(BASE_URL)
   const collectionLinks = getCollectionLinks(BASE_URL)
 
-  const navLinks = links.map(l =>
-    `<a href="${l.href}" class="navbar-link${activePage === l.key ? ' active' : ''}">${l.label}</a>`
-  ).join('')
+  const actualitesLink = links.find(l => l.key === 'actualites')
+  const museeLink      = links.find(l => l.key === 'musee')
+  const contactLink    = links.find(l => l.key === 'contact')
 
-  const colLinks = collectionLinks.map(l =>
-    `<a href="${l.href}" class="nav-dropdown-item">${l.label}</a>`
-  ).join('')
-
-  const mobileLinks = links.map(l =>
-    `<a href="${l.href}" class="block py-3 text-base font-semibold text-body border-b border-black/10 transition-opacity hover:opacity-75">${l.label}</a>`
-  )
-
-  const mobileColLinks = collectionLinks.map(l =>
-    `<a href="${l.href}" class="block py-2 pl-4 text-base text-body/80 border-b border-black/10 hover:text-black transition-colors">${l.label}</a>`
-  ).join('')
+  const renderLink = (l) => l ? `<a href="${l.href}"${activePage === l.key ? ' aria-current="page"' : ''} class="navbar-link${activePage === l.key ? ' active' : ''}">${l.label}</a>` : ''
+  const renderMobileLink = (l) => l ? `<a href="${l.href}"${activePage === l.key ? ' aria-current="page"' : ''} class="block py-3 text-base font-semibold text-body border-b border-black/10 transition-opacity hover:opacity-75">${l.label}</a>` : ''
 
   return `
   <!-- Skip link -->
@@ -68,31 +110,12 @@ export function createNavbar(activePage = '') {
 
     <!-- Desktop Links -->
     <div class="hidden lg:flex items-center gap-6 xl:gap-8 flex-1 ml-8">
-      ${links.slice(0, 4).map(l =>
-        `<a href="${l.href}" class="navbar-link${activePage === l.key ? ' active' : ''}">${l.label}</a>`
-      ).join('')}
-
-      <!-- Dropdown: Technologies -->
-      <div id="nav-dropdown" class="relative">
-        <button id="nav-dropdown-toggle"
-          class="flex items-center gap-1 text-sm font-semibold text-body hover:text-black transition-colors cursor-pointer bg-transparent border-none relative navbar-link${['mecanographie', 'impressions', 'imprimantes', 'magnetographie'].includes(activePage) ? ' active' : ''}"
-          aria-haspopup="true" aria-expanded="false"
-          style="font-family:var(--font-body)">
-          ${t('navbar.technologies', 'Technologies')}
-          <svg id="nav-dropdown-chevron" class="w-4 h-4 fill-body transition-transform duration-200 flex-shrink-0" viewBox="0 0 20 20" aria-hidden="true">
-            <path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/>
-          </svg>
-        </button>
-        <div id="nav-dropdown-menu"
-          class="absolute top-[calc(100%+14px)] left-0 bg-white rounded-xl shadow-2xl min-w-52 z-10 opacity-0 pointer-events-none -translate-y-2 transition-all duration-200 overflow-hidden"
-          role="menu">
-          ${colLinks}
-        </div>
-      </div>
-
-      ${links.slice(4).map(l =>
-        `<a href="${l.href}" class="navbar-link${activePage === l.key ? ' active' : ''}">${l.label}</a>`
-      ).join('')}
+      ${renderDesktopDropdown('association', t('navbar.association', "L'association"), associationLinks, activePage, ['association'])}
+      ${renderLink(actualitesLink)}
+      ${renderDesktopDropdown('histoire', t('navbar.histoire', 'Notre histoire'), historyLinks, activePage)}
+      ${renderLink(museeLink)}
+      ${renderDesktopDropdown('technologies', t('navbar.technologies', 'Technologies'), collectionLinks, activePage, ['imprimantes'])}
+      ${renderLink(contactLink)}
     </div>
 
     <!-- Language Switcher -->
@@ -127,22 +150,12 @@ export function createNavbar(activePage = '') {
     class="fixed z-40 left-0 right-0 bottom-0 overflow-y-auto flex flex-col gap-1 px-6 py-6 -translate-x-full transition-transform duration-400"
     style="top:var(--navbar-mob); background:var(--color-primary)">
 
-    ${mobileLinks.slice(0, 4).join('')}
-
-    <!-- Technologies submenu -->
-    <button id="mob-col-toggle"
-      class="flex items-center justify-between w-full py-3 text-base font-semibold text-body border-b border-black/10 bg-transparent border-l-0 border-r-0 border-t-0 cursor-pointer text-left"
-      style="font-family:var(--font-body)">
-      ${t('navbar.technologies', 'Technologies')}
-      <svg id="mob-col-chevron" class="w-4.5 h-4.5 fill-body transition-transform duration-200" viewBox="0 0 20 20" aria-hidden="true">
-        <path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/>
-      </svg>
-    </button>
-    <div id="mob-col-sub" class="hidden flex-col pl-4">
-      ${mobileColLinks}
-    </div>
-
-    ${mobileLinks.slice(4).join('')}
+    ${renderMobileSubmenu('association', t('navbar.association', "L'association"), associationLinks)}
+    ${renderMobileLink(actualitesLink)}
+    ${renderMobileSubmenu('histoire', t('navbar.histoire', 'Notre histoire'), historyLinks)}
+    ${renderMobileLink(museeLink)}
+    ${renderMobileSubmenu('technologies', t('navbar.technologies', 'Technologies'), collectionLinks)}
+    ${renderMobileLink(contactLink)}
 
     <!-- Mobile lang -->
     <div class="flex gap-6 mt-auto pt-6 border-t border-black/10">
@@ -167,27 +180,45 @@ export function initNavbarInteractions() {
   navbarDocListeners = new AbortController()
   const docSignal = { signal: navbarDocListeners.signal }
 
-  const dropdownToggle  = document.getElementById('nav-dropdown-toggle')
-  const dropdownMenu    = document.getElementById('nav-dropdown-menu')
-  const dropdownChevron = document.getElementById('nav-dropdown-chevron')
+  const dropdownIds = ['histoire', 'association', 'technologies']
 
-  function openDropdown() {
-    dropdownMenu.classList.remove('opacity-0', 'pointer-events-none', '-translate-y-2')
-    dropdownMenu.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0')
-    dropdownToggle.setAttribute('aria-expanded', 'true')
-    dropdownChevron.classList.add('rotate-180')
-  }
-  function closeDropdown() {
-    dropdownMenu.classList.add('opacity-0', 'pointer-events-none', '-translate-y-2')
-    dropdownMenu.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0')
-    dropdownToggle.setAttribute('aria-expanded', 'false')
-    dropdownChevron.classList.remove('rotate-180')
+  function closeDropdown(id) {
+    const menu    = document.querySelector(`[data-dropdown-menu="${id}"]`)
+    const toggle  = document.querySelector(`[data-dropdown-toggle="${id}"]`)
+    const chevron = document.querySelector(`[data-dropdown-chevron="${id}"]`)
+    if (!menu) return
+    menu.classList.add('opacity-0', 'pointer-events-none', '-translate-y-2')
+    menu.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0')
+    toggle?.setAttribute('aria-expanded', 'false')
+    chevron?.classList.remove('rotate-180')
   }
 
-  dropdownToggle?.addEventListener('click', (e) => {
-    e.stopPropagation()
-    dropdownMenu.classList.contains('opacity-100') ? closeDropdown() : openDropdown()
-    closeLangMenu()
+  function closeAllDropdowns(exceptId = null) {
+    dropdownIds.forEach(id => {
+      if (id !== exceptId) closeDropdown(id)
+    })
+  }
+
+  function openDropdown(id) {
+    closeAllDropdowns(id)
+    const menu    = document.querySelector(`[data-dropdown-menu="${id}"]`)
+    const toggle  = document.querySelector(`[data-dropdown-toggle="${id}"]`)
+    const chevron = document.querySelector(`[data-dropdown-chevron="${id}"]`)
+    if (!menu) return
+    menu.classList.remove('opacity-0', 'pointer-events-none', '-translate-y-2')
+    menu.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0')
+    toggle?.setAttribute('aria-expanded', 'true')
+    chevron?.classList.add('rotate-180')
+  }
+
+  dropdownIds.forEach(id => {
+    const toggle = document.querySelector(`[data-dropdown-toggle="${id}"]`)
+    const menu   = document.querySelector(`[data-dropdown-menu="${id}"]`)
+    toggle?.addEventListener('click', (e) => {
+      e.stopPropagation()
+      menu?.classList.contains('opacity-100') ? closeDropdown(id) : openDropdown(id)
+      closeLangMenu()
+    })
   })
 
   // Language switcher
@@ -208,7 +239,7 @@ export function initNavbarInteractions() {
   langToggle?.addEventListener('click', (e) => {
     e.stopPropagation()
     langMenu.classList.contains('opacity-100') ? closeLangMenu() : openLangMenu()
-    closeDropdown()
+    closeAllDropdowns()
   })
 
   document.querySelectorAll('.nav-lang-item').forEach(btn => {
@@ -220,7 +251,7 @@ export function initNavbarInteractions() {
     })
   })
 
-  document.addEventListener('click', () => { closeDropdown(); closeLangMenu() }, docSignal)
+  document.addEventListener('click', () => { closeAllDropdowns(); closeLangMenu() }, docSignal)
 
   // Mobile hamburger
   const hamburger  = document.getElementById('nav-hamburger')
@@ -248,22 +279,24 @@ export function initNavbarInteractions() {
     }
   })
 
-  // Mobile collections submenu
-  const mobColToggle  = document.getElementById('mob-col-toggle')
-  const mobColSub     = document.getElementById('mob-col-sub')
-  const mobColChevron = document.getElementById('mob-col-chevron')
+  // Mobile submenus
+  dropdownIds.forEach(id => {
+    const toggle  = document.querySelector(`[data-mob-toggle="${id}"]`)
+    const sub     = document.querySelector(`[data-mob-sub="${id}"]`)
+    const chevron = document.querySelector(`[data-mob-chevron="${id}"]`)
 
-  mobColToggle?.addEventListener('click', () => {
-    const isOpen = !mobColSub.classList.contains('hidden')
-    if (isOpen) {
-      mobColSub.classList.add('hidden')
-      mobColSub.classList.remove('flex')
-      mobColChevron.classList.remove('rotate-180')
-    } else {
-      mobColSub.classList.remove('hidden')
-      mobColSub.classList.add('flex')
-      mobColChevron.classList.add('rotate-180')
-    }
+    toggle?.addEventListener('click', () => {
+      const isOpen = !sub.classList.contains('hidden')
+      if (isOpen) {
+        sub.classList.add('hidden')
+        sub.classList.remove('flex')
+        chevron?.classList.remove('rotate-180')
+      } else {
+        sub.classList.remove('hidden')
+        sub.classList.add('flex')
+        chevron?.classList.add('rotate-180')
+      }
+    })
   })
 
   mobileMenu?.querySelectorAll('a').forEach(link => {
@@ -286,7 +319,7 @@ export function initNavbarInteractions() {
   })
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') { closeDropdown(); closeLangMenu() }
+    if (e.key === 'Escape') { closeAllDropdowns(); closeLangMenu() }
   }, docSignal)
 
   // Init lang (detects browser language on first visit)

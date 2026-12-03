@@ -33,15 +33,27 @@ export default defineConfig(() => ({
   ],
   // Allow fetching local JSON files in dev
   server: {
+    host: true,
     port: 5173,
+    watch: {
+      usePolling: true,
+      ignored: ['**/public/assets/images/**'],
+    },
   },
   build: {
     rollupOptions: {
       input: {
-        main:          resolve(import.meta.dirname, 'index.html'),
-        notreHistoire: resolve(import.meta.dirname, 'notre-histoire.html'),
-        nosMissions:   resolve(import.meta.dirname, 'nos-missions.html'),
-        association:   resolve(import.meta.dirname, 'association.html'),
+        main:               resolve(import.meta.dirname, 'index.html'),
+        site:               resolve(import.meta.dirname, 'site.html'),
+        frederikRosingBull: resolve(import.meta.dirname, 'frederik-rosing-bull.html'),
+        notreHistoire:      resolve(import.meta.dirname, 'notre-histoire.html'),
+        federationBull:     resolve(import.meta.dirname, 'federation-bull.html'),
+        entrepriseBull:     resolve(import.meta.dirname, 'entreprise-bull.html'),
+        nosAmbitions:       resolve(import.meta.dirname, 'nos-ambitions.html'),
+        nosMissions:        resolve(import.meta.dirname, 'nos-missions.html'),
+        notreStructure:     resolve(import.meta.dirname, 'notre-structure.html'),
+        notreFonctionnement:resolve(import.meta.dirname, 'notre-fonctionnement.html'),
+        association:        resolve(import.meta.dirname, 'association.html'),
         actualites:    resolve(import.meta.dirname, 'actualites.html'),
         article:       resolve(import.meta.dirname, 'article.html'),
         contact:       resolve(import.meta.dirname, 'contact.html'),

@@ -1,8 +1,16 @@
 {
   "navbar": {
     "histoire": "Our History",
+    "frederik_bull": "The Pioneer",
+    "la_saga": "The Saga",
+    "le_site": "The Site",
+    "federation_bull": "The Federation",
+    "entreprise_bull": "The Company",
     "association": "The Association",
+    "nos_ambitions": "Our Ambitions",
     "missions": "Our Missions",
+    "notre_structure": "Our Structure",
+    "notre_fonctionnement": "How We Operate",
     "actualites": "News",
     "technologies": "Technologies",
     "mecanographie": "Mechanical DP",
@@ -29,12 +37,12 @@
   "stats": {
     "stat1_num": "+500",
     "stat1_label": "Annual visitors",
-    "stat2_num": "70+",
+    "stat2_num": "+70",
     "stat2_label": "Years of history",
-    "stat3_num": "30+",
+    "stat3_num": "+30",
     "stat3_label": "Unique machines",
     "stat4_num": "100%",
-    "stat4_label": "Volunteers"
+    "stat4_label": "Free and Volunteer-run"
   },
   "association": {
     "title": "The PB2I Association",
@@ -135,9 +143,11 @@
     "place_title": "Let's talk in person",
     "addr_label": "Address:",
     "hours_label": "Opening times:",
-    "hours": "Tuesday and Thursday mornings, 9 am to 12 noon.<br>(Except July / August)",
+    "hours": "Wednesday mornings from 9 am to 12 noon (except July / August)<br>or by appointment: +33 6 71 72 24 95 / +33 7 86 38 35 55",
     "access_label": "How to find us:",
-    "access": "Take the avenue du Maréchal Juin<br>Enter the car park signposted:<br>GENERAL ELECTRIC<br>PARKING DU PERSONNEL"
+    "access": "Via avenue du Maréchal Juin<br>Then enter the car park signposted:<br>Musée de la Mécanographie",
+    "zoom_plan": "Enlarge site plan ↗",
+    "open_maps": "Open in Google Maps ↗"
   },
   "legal": {
     "title": "Legal Notice",
@@ -158,20 +168,25 @@
   },
   "hero": {
     "title": "Belfort Heritage of the IT Industry",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+    "description": "<p>Welcome to the website of the Association \"Belfort Heritage of the IT Industry\" - PB2I.<br>The association invites you to discover a unique industrial history right where it developed.<br>From 1960 to 1992, Belfort was home to a rare technological adventure.</p><p>Drawing on skills already present in the region (textiles, metallurgy, mechanics), Compagnie des Machines Bull established itself and first developed punched-card tabulating machines, ancestors of modern computing, followed by peripherals (printers and storage units), all the way to central processing units (desktop computers).</p><p>Come discover the only punched-card workshop still operating in France, along with a strong culture of enterprise and innovation that characterized the Belfort plant, shared with passion and enthusiasm by our active members.</p>",
     "cta_visit": "Visit the museum",
     "cta_more": "Learn more",
     "photo_caption_1": "Punched-card data processing workshop",
-    "photo_caption_2": "Permanent exhibition on our premises"
+    "photo_caption_2": "Permanent exhibition on our premises",
+    "photo_caption_3": "Printing and storage units",
+    "photo_caption_4": "Non-impact magnetographic printers"
   },
   "history": {
     "title": "Our History",
-    "body": "<p>Belfort's computer-industry heritage is inseparable from the presence of the Compagnie des Machines Bull, from 1950 to the present day. PB2I retraces this remarkable story, which shaped the technological and human development of the region.</p><p>Through our collections of punched-card machines, high-speed printers and magnetography equipment, we invite you to discover a unique chapter of our collective and industrial memory.</p>",
-    "cta": "Learn more"
+    "body": "<p>Belfort's computing industrial heritage is inseparable from the presence in the city of the Compagnie des Machines Bull from 1960 to 1992. PB2I retraces this epic journey that shaped the technological and human development of our territory, city, region and department.</p><p>Through our collections of punched-card unit record machines, storage peripherals, impact or magnetographic printers, as well as microcomputers, we invite you to discover a unique chapter of our collective industrial memory.</p>",
+    "cta": "Learn more",
+    "fig_site": "The site",
+    "fig_saga": "The saga",
+    "fig_mecanographie": "Mechanical data processing"
   },
   "whoarewe": {
     "title_section": "Who are we?",
-    "body": "<p>Our active group is made up of dedicated volunteers and a few supporters, within the Belfort Heritage of the IT Industry association. Most of our work involves keeping the restored machines in working order, developing demonstrations and presenting our industrial heritage.</p><p>We have a 1950s punched-card data processing workshop, installed on our premises as a permanent exhibition and run by several technicians, as well as an extensive archive of company documentation.</p>",
+    "body": "<p>Our active group is made up of dedicated volunteers and a few supporters, within the Belfort Heritage of the IT Industry association. Our activity focuses on keeping the restored machines in operational condition, giving active and interactive demonstrations, and presenting our industrial heritage.</p><p>On our premises, we have a fully functional 1950s punched-card data processing workshop, a permanent exhibition of printing and storage peripherals, a working collection of computers from the 1960s to the 1980s, as well as an extensive archive of company documentation (technical documents, photos, advertisements, press articles, etc.).</p>",
     "cta": "Discover the association"
   },
   "news": {
@@ -182,7 +197,8 @@
   },
   "collections": {
     "title": "The museum's collections",
-    "musee_caption": "PB2I Museum"
+    "musee_caption": "PB2I Museum",
+    "other_collections": "Our other collections"
   },
   "actualites": {
     "title": "News",
@@ -225,6 +241,7 @@
     "eyebrow": "Our collections",
     "title": "Printers",
     "intro": "Designed and built in Belfort without interruption for more than 40 years, these machines kept pushing back the limits of printing speed. Two types of printers can be distinguished:",
+    "impact_title": "Impact printers",
     "tech_title": "The two main impact-printer technologies",
     "tech_intro": "The earliest computer printers were known as \"impact\" printers: a hammer struck the paper through an inked ribbon against a raised character, much like a typewriter. In Belfort, Bull developed two major technologies in this field.",
     "tab_drum": "Drum printers",
@@ -254,6 +271,11 @@
     "nonimpact_title": "The development of non-impact printers in Belfort",
     "nonimpact_p1": "By the late 1960s, hardware was becoming ever more powerful (computing power, data access times, storage capacity, and so on). Impact printers — in which a hammer strikes the paper through an inked ribbon — had reached remarkable speeds (up to 1200 lines per minute), yet they had become a genuine bottleneck at the output of computer systems.",
     "nonimpact_p2": "New printing processes had to be found, faster and quieter: this was the birth of the so-called \"non-impact\" technologies. It was in this context that Bull's Belfort centre successfully embarked on the research and development of magnetography, a technology that would earn the site worldwide renown for several decades.",
+    "mag_title": "Magnetography",
+    "products_title": "The products",
+    "flipbook_title": "The development of \"non-impact\" printers at Bull Belfort",
+    "book_eyebrow": "Further reading...",
+    "book_section_title": "Founding publication",
     "book_tag": "Manuscript",
     "book_title": "Founding paper",
     "book_desc": "An invited paper at the IEEE Intermag 1980 conference in Boston, this publication was the first official communication on the magnetographic technology developed by Bull in Belfort. It was followed by some thirty further contributions between 1980 and 2000.",
