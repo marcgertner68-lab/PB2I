@@ -226,6 +226,14 @@
     "francebleu": "Testimonial from a former Bull Belfort plant employee, France Bleu Belfort Montbéliard interview",
     "museums_title": "Other computing associations and museums around the world"
   },
+  "fonctionnement": {
+    "gate_title": "Members-only area",
+    "gate_desc": "Please enter the password to access Annual General Meeting documents and minutes.",
+    "gate_label": "Password",
+    "gate_placeholder": "••••",
+    "gate_submit": "Unlock",
+    "gate_error": "Incorrect password. Please try again."
+  },
   "actualites": {
     "title": "News",
     "no_articles": "No articles available at the moment."

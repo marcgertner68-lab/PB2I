@@ -123,5 +123,13 @@
     "tourisme": "Lien vers l’Office du Tourisme de Belfort pour les RDV de visite guidée",
     "francebleu": "Témoignage d’un ancien salarié de l’usine Bull Belfort, interview de France Bleu Belfort Montbéliard",
     "museums_title": "Autres associations ou musées informatiques dans le monde"
+  },
+  "fonctionnement": {
+    "gate_title": "Accès réservé aux membres",
+    "gate_desc": "Veuillez saisir le mot de passe pour accéder aux documents et comptes-rendus d'assemblées générales.",
+    "gate_label": "Mot de passe",
+    "gate_placeholder": "••••",
+    "gate_submit": "Valider",
+    "gate_error": "Mot de passe incorrect. Veuillez réessayer."
   }
 }

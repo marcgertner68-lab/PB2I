@@ -226,6 +226,14 @@
     "francebleu": "Bericht eines ehemaligen Mitarbeiters des Bull-Werks Belfort, Interview von France Bleu Belfort Montbéliard",
     "museums_title": "Weitere Informatikvereine und -museen weltweit"
   },
+  "fonctionnement": {
+    "gate_title": "Zugang für Mitglieder",
+    "gate_desc": "Bitte geben Sie das Passwort ein, um auf die Dokumente und Protokolle der Mitgliederversammlungen zuzugreifen.",
+    "gate_label": "Passwort",
+    "gate_placeholder": "••••",
+    "gate_submit": "Freischalten",
+    "gate_error": "Falsches Passwort. Bitte versuchen Sie es erneut."
+  },
   "actualites": {
     "title": "Aktuelles",
     "no_articles": "Derzeit sind keine Artikel verfügbar."
