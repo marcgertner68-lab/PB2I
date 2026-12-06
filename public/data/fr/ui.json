@@ -16,6 +16,9 @@
     "mecanographie": "Mécanographie",
     "imprimantes": "Impressions",
     "magnetographie": "Magnétographie",
+    "ordinateurs": "Ordinateurs",
+    "documentation": "Documentation",
+    "liens_externes": "Liens externes",
     "collections": "Nos collections",
     "musee": "Nos collections",
     "contact": "Contact",
@@ -97,5 +100,28 @@
   },
   "collections": {
     "other_collections": "Nos autres collections"
+  },
+  "documentation": {
+    "intro": "Choisissez d’un clic dans la liste le document que vous désirez consulter et/ou télécharger :",
+    "doc1": "Usine de Belfort",
+    "doc2": "En route vers l’ordinateur 1 – Extrait document FEB Paris",
+    "doc3": "En route vers l’ordinateur 2 – Extrait document FEB Paris",
+    "doc4": "Imprimantes impact BULL – Extrait document FEB",
+    "doc5": "La belt et son système de frappe",
+    "doc6": "Procédé de fabrication de la belt",
+    "doc7": "Imprimantes développées ou achetées à Bull Belfort",
+    "doc8": "Le développement des imprimantes non-impact à Belfort",
+    "doc9": "De la Magnétographie au Serveur d’impression"
+  },
+  "liens": {
+    "bull_title": "Société Bull",
+    "bull_desc": "La société Bull est à nouveau active depuis Avril 2026, après 14 ans d’intégration comme filiale et marque de la société Atos puis Eviden.",
+    "bull_link": "Description du Patrimoine de la Société",
+    "feb_title": "Fédération des Équipes Bull et ACS Séniors",
+    "media_title": "Visites & Témoignages",
+    "tandem": "Notre Musée présenté par notre Gestionnaire de Site TANDEM",
+    "tourisme": "Lien vers l’Office du Tourisme de Belfort pour les RDV de visite guidée",
+    "francebleu": "Témoignage d’un ancien salarié de l’usine Bull Belfort, interview de France Bleu Belfort Montbéliard",
+    "museums_title": "Autres associations ou musées informatiques dans le monde"
   }
 }

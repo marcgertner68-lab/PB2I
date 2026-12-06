@@ -55,5 +55,8 @@ export function getCollectionLinks(baseUrl = '/') {
     { label: t('navbar.mecanographie'),  href: `${baseUrl}collections/mecanographie.html`, key: 'mecanographie' },
     { label: t('navbar.imprimantes'),    href: `${baseUrl}collections/impressions.html`, key: 'impressions' },
     { label: t('navbar.magnetographie'), href: `${baseUrl}collections/magnetographie.html`, key: 'magnetographie' },
+    { label: t('navbar.ordinateurs', 'Ordinateurs'), href: `${baseUrl}collections/ordinateurs.html`, key: 'ordinateurs' },
+    { label: t('navbar.documentation', 'Documentation'), href: `${baseUrl}collections/documentation.html`, key: 'documentation' },
+    { label: t('navbar.liens_externes', 'Liens externes'), href: `${baseUrl}collections/liens-externes.html`, key: 'liens-externes' },
   ]
 }

@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "id": "activites-4eme-trimestre-2026",
+      "title": "Q4 2026 Activities",
+      "excerpt": "Cataloguing Angers equipment, new Micral tour and donation of an IBM 010 keypunch mechanism.",
+      "date": "2026-10-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2026/10/M%C3%A9dia.webp",
+      "content": [
+        "The end-of-year programme will focus on continuing to catalogue the equipment received from the Angers plant and setting up redesigned visitor trails covering the punched-card workshop and Belfort-built hardware, modernising the static display and creating a new trail dedicated to the Micral microcomputer range.",
+        "In early October, a former Bull employee from Caen — a site that closed in 2018 — contacted us to ask whether we might be interested in an 'old machine'. Careful inspection revealed it to be the upper keying and punching mechanism of an IBM punched-card keypunch (IBM 010 series).",
+        "Always good sports, we will see if it is possible to add this new piece to the museum's collections.",
+        {
+          "type": "image",
+          "src": "/assets/images/2026/10/M%C3%A9dia.webp",
+          "caption": "Upper mechanism of an IBM keypunch (IBM 010 series)",
+          "size": "wide"
+        }
+      ],
+      "images": [],
+      "tags": [
+        "New",
+        "Collections",
+        "Micral",
+        "2026"
+      ]
+    },
+    {
       "id": "journes-patrimoine-2026",
       "title": "2026 European Heritage Days",
       "excerpt": "Around 140 visitors welcomed for this new edition",
@@ -71,14 +97,63 @@
       ]
     },
     {
-      "id": "journees-patrimoine-septembre-2025",
-      "title": "Heritage Days & Activities — September 2025",
-      "excerpt": "2025 European Heritage Days and September 2025 updates at the PB2I Museum.",
+      "id": "activites-t1-2026",
+      "title": "Q1 2026 Activities",
+      "excerpt": "PB2I featured in the Belfort local magazine and visit from an Italian group.",
+      "date": "2026-01-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2026/01/20260509_154703.webp",
+      "content": [
+        "Our association is featured in the Belfort local magazine:",
+        {
+          "type": "image",
+          "src": "/assets/images/2026/01/20260509_154703.webp",
+          "caption": "PB2I in the Belfort local magazine",
+          "size": "wide"
+        },
+        "Our visits are going international: an Italian group came to explore our collections at the end of March."
+      ],
+      "images": [
+        "/assets/images/2026/07/10000567151.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0026.webp"
+      ],
+      "tags": [
+        "Visit",
+        "Press",
+        "2026"
+      ]
+    },
+    {
+      "id": "activites-4eme-trimestre-2025",
+      "title": "Q4 2025 Activities",
+      "excerpt": "Q4 2025 activity update at the PB2I Museum.",
+      "date": "2025-10-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2014/10/photo.webp",
+      "content": [
+        "Find below the late-2025 activity update at the PB2I Museum."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "September 2025 Update (PDF)",
+          "url": "/assets/pdf/2025/09/MajSept2025.pdf"
+        }
+      ],
+      "tags": [
+        "Activities",
+        "2025"
+      ]
+    },
+    {
+      "id": "journee-patrimoine-2025",
+      "title": "2025 Heritage Day",
+      "excerpt": "2025 European Heritage Days at the PB2I Museum.",
       "date": "2025-09-21",
       "author": "PB2I",
       "thumbnail": "/assets/images/2026/10/IMG-20260919-WA0033.webp",
       "content": [
-        "Find below the documents from the 2025 Heritage Days and the September 2025 activity update."
+        "Find below the documents and programme from the 2025 European Heritage Days at the PB2I Museum."
       ],
       "images": [],
       "attachments": [
@@ -89,16 +164,64 @@
         {
           "label": "Heritage Days 2025 — Programme (PDF)",
           "url": "/assets/pdf/2025/09/JourPatrimoine2025.pdf"
-        },
-        {
-          "label": "September 2025 Update (PDF)",
-          "url": "/assets/pdf/2025/09/MajSept2025.pdf"
         }
       ],
       "tags": [
         "Heritage",
         "Exhibition",
         "2025"
+      ]
+    },
+    {
+      "id": "activites-1er-trimestre-2025",
+      "title": "Q1 2025 Activities",
+      "excerpt": "Record attendance in January 2025 and many visits in February and March.",
+      "date": "2025-01-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2025/01/2026-12-06%20145046.webp",
+      "content": [
+        "January 2025 set a visitor record: at the start of the year we already welcomed 90 visitors (former Bull employees, associations and high schools).",
+        "In February and March, many more visits followed. Find full details for this period in the documents below."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "January 2025 Update (PDF)",
+          "url": "/assets/pdf/2025/01/MAJ-Janv2025.pdf"
+        },
+        {
+          "label": "February – March 2025 Update (PDF)",
+          "url": "/assets/pdf/2025/03/MAJ-fev2025.pdf"
+        }
+      ],
+      "tags": [
+        "Visit",
+        "Activities",
+        "2025"
+      ]
+    },
+    {
+      "id": "activites-4eme-trimestre-2024",
+      "title": "Q4 2024 Activities",
+      "excerpt": "The Museum welcomes an international delegation as part of an ERASMUS project.",
+      "date": "2024-12-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2024/12/2026-12-06%20144015.webp",
+      "content": [
+        "On 10 December 2024, the Museum welcomed an international delegation through an 'ERASMUS' project led by Ms Hoffert from Lycée Condorcet.",
+        "Another busy end of the year: we are welcoming many individual visitors following school visits by their children or the Heritage Days. They come from Alsace, Haute-Saône and the Territoire de Belfort. Before the end of the year we are also expecting the Chèvremont association and the Étueffont cider-press association."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Learn more — ERASMUS Project December 2024 (PDF)",
+          "url": "/assets/pdf/2024/12/ERASMUS-Dec2024.pdf"
+        }
+      ],
+      "tags": [
+        "Visit",
+        "ERASMUS",
+        "2024"
       ]
     },
     {
@@ -164,6 +287,31 @@
       "tags": [
         "Visit",
         "Jura"
+      ]
+    },
+    {
+      "id": "activites-3eme-trimestre-2024",
+      "title": "Q3 2024 Activities",
+      "excerpt": "Visit from a nationwide CGCFE group, local and English students, and summer openings for holidaymakers.",
+      "date": "2024-05-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2024/06/GroupeSuisse.webp",
+      "content": [
+        "On 1 June 2024, a CGCFE group from across France discovered the Museum and left many warm remarks in our guestbook.",
+        "In June, we also welcomed more schools, Lycée Condorcet, and on 27 June a group of 11 English students.",
+        "In July and August, the Museum opened every Tuesday morning to welcome holidaymakers from the Étang des Forges campsite."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "May – June 2024 Activities (PDF)",
+          "url": "/assets/pdf/2024/05/ActivitesMaiJuin24.pdf"
+        }
+      ],
+      "tags": [
+        "Visit",
+        "Activities",
+        "2024"
       ]
     },
     {
@@ -261,7 +409,7 @@
     {
       "id": "ag-pb2i-2024",
       "title": "PB2I 2024 AGM",
-      "excerpt": "Document from the 2024 PB2I Annual General Meeting.",
+      "excerpt": "2024 AGM Minutes",
       "date": "2024-04-01",
       "author": "PB2I",
       "thumbnail": "/assets/og-image.webp",
@@ -283,7 +431,7 @@
     },
     {
       "id": "ag-acs-pb2i-2024",
-      "title": "ACS and PB2I Annual General Meeting",
+      "title": "2024 AGM Programme",
       "excerpt": "Annual General Meeting of ACS and PB2I on 13 March 2024.",
       "date": "2024-03-13",
       "author": "PB2I",
@@ -294,7 +442,8 @@
       "images": [],
       "tags": [
         "AGM",
-        "Association"
+        "Association",
+        "2024"
       ]
     }
   ]

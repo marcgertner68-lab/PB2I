@@ -16,6 +16,9 @@
     "mecanographie": "Mechanographie",
     "imprimantes": "Druck",
     "magnetographie": "Magnetographie",
+    "ordinateurs": "Computer",
+    "documentation": "Dokumentation",
+    "liens_externes": "Externe Links",
     "collections": "Unsere Sammlungen",
     "musee": "Unsere Sammlungen",
     "contact": "Kontakt",
@@ -199,6 +202,29 @@
     "title": "Die Sammlungen des Museums",
     "musee_caption": "PB2I-Museum",
     "other_collections": "Unsere weiteren Sammlungen"
+  },
+  "documentation": {
+    "intro": "Klicken Sie auf ein Dokument in der Liste, um es anzusehen und/oder herunterzuladen:",
+    "doc1": "Werk Belfort",
+    "doc2": "Auf dem Weg zum Computer 1 – Auszug FEB Paris",
+    "doc3": "Auf dem Weg zum Computer 2 – Auszug FEB Paris",
+    "doc4": "BULL Impact-Drucker – Auszug FEB",
+    "doc5": "Das Druckband (Belt) und sein Anschlagsystem",
+    "doc6": "Herstellungsverfahren des Druckbands (Belt)",
+    "doc7": "Bei Bull Belfort entwickelte oder erworbene Drucker",
+    "doc8": "Die Entwicklung der Non-Impact-Drucker in Belfort",
+    "doc9": "Von der Magnetografie zum Druckserver"
+  },
+  "liens": {
+    "bull_title": "Unternehmen Bull",
+    "bull_desc": "Das Unternehmen Bull ist seit April 2026 wieder eigenständig aktiv, nach 14 Jahren Integration als Tochtergesellschaft und Marke von Atos und später Eviden.",
+    "bull_link": "Beschreibung des Unternehmenserbes",
+    "feb_title": "Föderation der Bull-Teams und ACS Seniors",
+    "media_title": "Besuche & Zeitzeugenberichte",
+    "tandem": "Unser Museum vorgestellt von unserem Standortverwalter TANDEM",
+    "tourisme": "Link zum Fremdenverkehrsamt Belfort für geführte Besichtigungen",
+    "francebleu": "Bericht eines ehemaligen Mitarbeiters des Bull-Werks Belfort, Interview von France Bleu Belfort Montbéliard",
+    "museums_title": "Weitere Informatikvereine und -museen weltweit"
   },
   "actualites": {
     "title": "Aktuelles",

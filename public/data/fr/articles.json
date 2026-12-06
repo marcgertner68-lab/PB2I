@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "id": "activites-4eme-trimestre-2026",
+      "title": "Activités du 4ème Trimestre 2026",
+      "excerpt": "Classement du matériel d'Angers, nouveaux parcours Micral et don d'une perforatrice IBM 010.",
+      "date": "2026-10-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2026/10/M%C3%A9dia.webp",
+      "content": [
+        "Le programme de la fin d'année sera plutôt centré sur la poursuite du classement du matériel en provenance de l'usine d'Angers et sur la mise en place de parcours réinventés autour de l'atelier de mécanographie et du matériel fabriqué à Belfort, afin de moderniser la présentation statique et de créer un nouveau parcours dédié à la gamme de micro-ordinateurs Micral.",
+        "Début octobre, un collaborateur Bull de Caen — site qui a fermé en 2018 — nous a contactés pour savoir si nous serions intéressés par une « vieille machine ». Une étude attentive nous a permis de comprendre qu'il s'agit du mécanisme supérieur de saisie et de perforation d'une perforatrice de cartes perforées IBM (série IBM 010).",
+        "Bon joueur, nous allons voir s'il est possible de verser cette nouvelle pièce dans les collections du musée.",
+        {
+          "type": "image",
+          "src": "/assets/images/2026/10/M%C3%A9dia.webp",
+          "caption": "Mécanisme supérieur de perforatrice IBM (série IBM 010)",
+          "size": "wide"
+        }
+      ],
+      "images": [],
+      "tags": [
+        "Nouveau",
+        "Collections",
+        "Micral",
+        "2026"
+      ]
+    },
+    {
       "id": "journes-patrimoine-2026",
       "title": "Journées du Patrimoine 2026",
       "excerpt": "Environ 140 visiteurs reçus pour cette nouvelle édition",
@@ -71,14 +97,63 @@
       ]
     },
     {
-      "id": "journees-patrimoine-septembre-2025",
-      "title": "Journées du Patrimoine & Activités — Septembre 2025",
-      "excerpt": "Journées du Patrimoine 2025 et actualités de septembre 2025 au musée PB2I.",
+      "id": "activites-t1-2026",
+      "title": "Activités du 1er Trimestre 2026",
+      "excerpt": "PB2I à l'honneur dans le magazine local de Belfort et accueil d'un groupe italien.",
+      "date": "2026-01-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2026/01/20260509_154703.webp",
+      "content": [
+        "Notre association est à l'honneur dans le magazine local de Belfort :",
+        {
+          "type": "image",
+          "src": "/assets/images/2026/01/20260509_154703.webp",
+          "caption": "PB2I dans le magazine local de Belfort",
+          "size": "wide"
+        },
+        "Nos visites s'internationalisent : un groupe italien s'est intéressé à nos collections fin mars."
+      ],
+      "images": [
+        "/assets/images/2026/07/10000567151.webp",
+        "/assets/images/2026/10/IMG-20260919-WA0026.webp"
+      ],
+      "tags": [
+        "Visite",
+        "Presse",
+        "2026"
+      ]
+    },
+    {
+      "id": "activites-4eme-trimestre-2025",
+      "title": "Activités du 4ème Trimestre 2025",
+      "excerpt": "Mise à jour des activités du 4ème trimestre 2025 au musée PB2I.",
+      "date": "2025-10-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2014/10/photo.webp",
+      "content": [
+        "Retrouvez ci-dessous la mise à jour des activités de fin d'année 2025 au musée PB2I."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Mise à jour Septembre 2025 (PDF)",
+          "url": "/assets/pdf/2025/09/MajSept2025.pdf"
+        }
+      ],
+      "tags": [
+        "Activités",
+        "2025"
+      ]
+    },
+    {
+      "id": "journee-patrimoine-2025",
+      "title": "Journée du Patrimoine 2025",
+      "excerpt": "Journée du Patrimoine 2025 au musée PB2I.",
       "date": "2025-09-21",
       "author": "PB2I",
       "thumbnail": "/assets/images/2026/10/IMG-20260919-WA0033.webp",
       "content": [
-        "Retrouvez les documents et comptes-rendus des Journées du Patrimoine 2025 ainsi que la mise à jour des activités de septembre 2025."
+        "Retrouvez les documents et le programme des Journées du Patrimoine 2025 au musée PB2I."
       ],
       "images": [],
       "attachments": [
@@ -89,16 +164,64 @@
         {
           "label": "Journée du Patrimoine 2025 — Programme (PDF)",
           "url": "/assets/pdf/2025/09/JourPatrimoine2025.pdf"
-        },
-        {
-          "label": "Mise à jour Septembre 2025 (PDF)",
-          "url": "/assets/pdf/2025/09/MajSept2025.pdf"
         }
       ],
       "tags": [
         "Patrimoine",
         "Exposition",
         "2025"
+      ]
+    },
+    {
+      "id": "activites-1er-trimestre-2025",
+      "title": "Activités 1er Trimestre 2025",
+      "excerpt": "Record de visiteurs dès janvier 2025 et nombreuses visites en février et mars.",
+      "date": "2025-01-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2025/01/2026-12-06%20145046.webp",
+      "content": [
+        "Janvier 2025 détient le record de visiteurs : en ce début d’année nous avons déjà reçu 90 visiteurs (des anciens Bullistes, des associations et des lycées).",
+        "En février et mars, de nombreuses visites en ce début d’année. Retrouvez plus de détails sur cette période dans les documents ci-dessous."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Mise à jour Janvier 2025 (PDF)",
+          "url": "/assets/pdf/2025/01/MAJ-Janv2025.pdf"
+        },
+        {
+          "label": "Mise à jour Février – Mars 2025 (PDF)",
+          "url": "/assets/pdf/2025/03/MAJ-fev2025.pdf"
+        }
+      ],
+      "tags": [
+        "Visite",
+        "Activités",
+        "2025"
+      ]
+    },
+    {
+      "id": "activites-4eme-trimestre-2024",
+      "title": "Activités 4ème Trimestre 2024",
+      "excerpt": "Le Musée accueille une délégation internationale dans le cadre d'un projet ERASMUS.",
+      "date": "2024-12-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2024/12/2026-12-06%20144015.webp",
+      "content": [
+        "Le 10 décembre 2024, le Musée accueille une délégation internationale via un projet « ERASMUS » piloté par Mme Hoffert du lycée Condorcet.",
+        "Une fin d’année encore bien fréquentée : en cette fin d’année nous recevons beaucoup de particuliers suite à la visite du Musée par les enfants via les écoles ou suite à la journée du patrimoine. Ils nous viennent d’Alsace, de Haute-Saône et du Territoire de Belfort. Nous attendons sur cette fin d’année : l’association de Chèvremont et celle du pressoir d’Étueffont."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Pour en savoir plus — Projet ERASMUS Décembre 2024 (PDF)",
+          "url": "/assets/pdf/2024/12/ERASMUS-Dec2024.pdf"
+        }
+      ],
+      "tags": [
+        "Visite",
+        "ERASMUS",
+        "2024"
       ]
     },
     {
@@ -164,6 +287,31 @@
       "tags": [
         "Visite",
         "Jura"
+      ]
+    },
+    {
+      "id": "activites-3eme-trimestre-2024",
+      "title": "Activités 3ème Trimestre 2024",
+      "excerpt": "Accueil d'un groupe CGCFE, de scolaires, d'élèves anglais et ouvertures estivales pour les vacanciers.",
+      "date": "2024-05-01",
+      "author": "PB2I",
+      "thumbnail": "/assets/images/2024/06/GroupeSuisse.webp",
+      "content": [
+        "Le 1er juin 2024, c’est un groupe CGCFE de toute la France qui découvre le Musée. Ils laisseront de nombreux commentaires sur notre livre d’or.",
+        "En juin, nous recevrons encore des écoles, le lycée Condorcet et le 27 juin un groupe de 11 élèves anglais.",
+        "En juillet et août, le Musée sera ouvert tous les mardis matin pour accueillir les vacanciers du Camping de l’Étang des Forges."
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "label": "Activités Mai – Juin 2024 (PDF)",
+          "url": "/assets/pdf/2024/05/ActivitesMaiJuin24.pdf"
+        }
+      ],
+      "tags": [
+        "Visite",
+        "Activités",
+        "2024"
       ]
     },
     {
@@ -261,7 +409,7 @@
     {
       "id": "ag-pb2i-2024",
       "title": "AG PB2I 2024",
-      "excerpt": "Document de l'Assemblée Générale 2024 de PB2I.",
+      "excerpt": "Compte-rendu AG 2024",
       "date": "2024-04-01",
       "author": "PB2I",
       "thumbnail": "/assets/og-image.webp",
@@ -283,8 +431,8 @@
     },
     {
       "id": "ag-acs-pb2i-2024",
-      "title": "AG de ACS et PB2I",
-      "excerpt": "Assemblée Générale de ACS et PB2I le 13 mars 2024.",
+      "title": "Programme AG 2024",
+      "excerpt": "Assemblée Générale d'ACS et PB2I le 13 mars 2024.",
       "date": "2024-03-13",
       "author": "PB2I",
       "thumbnail": "/assets/og-image.webp",
@@ -294,7 +442,8 @@
       "images": [],
       "tags": [
         "AG",
-        "Association"
+        "Association",
+        "2024"
       ]
     }
   ]

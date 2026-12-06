@@ -61,6 +61,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://pb2i-belfort.fr/collections/ordinateurs.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pb2i-belfort.fr/collections/documentation.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pb2i-belfort.fr/collections/liens-externes.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://pb2i-belfort.fr/contact.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
@@ -69,6 +84,11 @@
     <loc>https://pb2i-belfort.fr/mentions-legales.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://pb2i-belfort.fr/article.html?id=activites-4eme-trimestre-2026</loc>
+    <lastmod>2026-10-01</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pb2i-belfort.fr/article.html?id=journes-patrimoine-2026</loc>
@@ -81,8 +101,28 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pb2i-belfort.fr/article.html?id=journees-patrimoine-septembre-2025</loc>
+    <loc>https://pb2i-belfort.fr/article.html?id=activites-t1-2026</loc>
+    <lastmod>2026-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pb2i-belfort.fr/article.html?id=activites-4eme-trimestre-2025</loc>
+    <lastmod>2025-10-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pb2i-belfort.fr/article.html?id=journee-patrimoine-2025</loc>
     <lastmod>2025-09-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pb2i-belfort.fr/article.html?id=activites-1er-trimestre-2025</loc>
+    <lastmod>2025-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pb2i-belfort.fr/article.html?id=activites-4eme-trimestre-2024</loc>
+    <lastmod>2024-12-01</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -103,6 +143,11 @@
   <url>
     <loc>https://pb2i-belfort.fr/article.html?id=visite-jura-suisse-2024</loc>
     <lastmod>2024-05-04</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://pb2i-belfort.fr/article.html?id=activites-3eme-trimestre-2024</loc>
+    <lastmod>2024-05-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

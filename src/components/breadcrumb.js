@@ -28,6 +28,9 @@ function getTrail(activePage) {
     'impressions':          [home, tech, { label: t('navbar.imprimantes', 'Impressions') }],
     'imprimantes':          [home, tech, { label: t('navbar.imprimantes', 'Impressions') }],
     'magnetographie':       [home, tech, { label: t('navbar.magnetographie', 'Magnétographie') }],
+    'ordinateurs':          [home, tech, { label: t('navbar.ordinateurs', 'Ordinateurs') }],
+    'documentation':        [home, tech, { label: t('navbar.documentation', 'Documentation') }],
+    'liens-externes':       [home, tech, { label: t('navbar.liens_externes', 'Liens externes') }],
     'contact':              [home, { label: t('navbar.contact', 'Contact') }],
     'legal':                [home, { label: t('footer.legal', 'Mentions légales') }],
   }

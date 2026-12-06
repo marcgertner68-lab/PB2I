@@ -60,8 +60,11 @@ export default defineConfig(() => ({
         mentionsLegales:resolve(import.meta.dirname, 'mentions-legales.html'),
         mecanographie: resolve(import.meta.dirname, 'collections/mecanographie.html'),
         impressions:   resolve(import.meta.dirname, 'collections/impressions.html'),
-        magnetographie:resolve(import.meta.dirname, 'collections/magnetographie.html'),
-        musee:         resolve(import.meta.dirname, 'collections/musee.html'),
+        magnetographie:     resolve(import.meta.dirname, 'collections/magnetographie.html'),
+        ordinateurs:        resolve(import.meta.dirname, 'collections/ordinateurs.html'),
+        documentation:      resolve(import.meta.dirname, 'collections/documentation.html'),
+        liensExternes:      resolve(import.meta.dirname, 'collections/liens-externes.html'),
+        musee:              resolve(import.meta.dirname, 'collections/musee.html'),
       }
     }
   }

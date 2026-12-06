@@ -16,6 +16,9 @@
     "mecanographie": "Mechanical DP",
     "imprimantes": "Printing",
     "magnetographie": "Magnetography",
+    "ordinateurs": "Computers",
+    "documentation": "Documentation",
+    "liens_externes": "External Links",
     "collections": "Our Collections",
     "musee": "Our Collections",
     "contact": "Contact",
@@ -199,6 +202,29 @@
     "title": "The museum's collections",
     "musee_caption": "PB2I Museum",
     "other_collections": "Our other collections"
+  },
+  "documentation": {
+    "intro": "Click a document in the list below to view and/or download it:",
+    "doc1": "Belfort Plant",
+    "doc2": "On the road to the computer 1 – FEB Paris document excerpt",
+    "doc3": "On the road to the computer 2 – FEB Paris document excerpt",
+    "doc4": "BULL Impact Printers – FEB document excerpt",
+    "doc5": "The print belt and its hammer strike system",
+    "doc6": "Belt manufacturing process",
+    "doc7": "Printers developed or acquired at Bull Belfort",
+    "doc8": "The development of non-impact printers in Belfort",
+    "doc9": "From Magnetography to the Print Server"
+  },
+  "liens": {
+    "bull_title": "Bull Company",
+    "bull_desc": "Bull has been active again since April 2026, following 14 years of integration as a subsidiary and brand of Atos and later Eviden.",
+    "bull_link": "Description of the Company's Heritage",
+    "feb_title": "Federation of Bull Teams and ACS Seniors",
+    "media_title": "Visits & Testimonials",
+    "tandem": "Our Museum presented by our Site Manager TANDEM",
+    "tourisme": "Link to the Belfort Tourist Office for guided tour bookings",
+    "francebleu": "Testimonial from a former Bull Belfort plant employee, France Bleu Belfort Montbéliard interview",
+    "museums_title": "Other computing associations and museums around the world"
   },
   "actualites": {
     "title": "News",
