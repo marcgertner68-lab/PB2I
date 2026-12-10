@@ -44,7 +44,7 @@ async function loadArticle() {
       const el = document.querySelector(selector)
       if (el && content) el.setAttribute(el.tagName === 'LINK' ? 'href' : 'content', content)
     }
-    const pageUrl = new URL(`article.html?id=${encodeURIComponent(article.id)}`, window.location.href).href
+    const pageUrl = `https://pb2i-belfort.fr/article.html?id=${encodeURIComponent(article.id)}`
     const thumbAbs = article.thumbnail.startsWith('http')
       ? article.thumbnail
       : new URL(article.thumbnail.replace(/^\//, ''), 'https://pb2i-belfort.fr/').href
@@ -53,7 +53,20 @@ async function loadArticle() {
     setMeta('meta[property="og:description"]', article.excerpt || '')
     setMeta('meta[name="description"]', article.excerpt || '')
     setMeta('meta[property="og:url"]', pageUrl)
-    setMeta('link[rel="canonical"]', pageUrl)
+
+    // Dynamically create/update canonical link so Googlebot never sees a static bare article.html canonical
+    let canonicalEl = document.querySelector('link[rel="canonical"]')
+    if (!canonicalEl) {
+      canonicalEl = document.createElement('link')
+      canonicalEl.rel = 'canonical'
+      document.head.appendChild(canonicalEl)
+    }
+    canonicalEl.href = pageUrl
+
+    // Prevent bare article.html (missing or unknown ?id=) from being indexed as a duplicate / soft-404
+    if (!articleId || !all.some(a => a.id === articleId)) {
+      setMeta('meta[name="robots"]', 'noindex, follow')
+    }
 
     // Inject Schema.org NewsArticle JSON-LD for rich search results
     const ldScript = document.getElementById('pb2i-article-ld') || document.createElement('script')
