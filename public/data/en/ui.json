@@ -29,7 +29,7 @@
     "logo_alt": "PB2I logo — Lion of Belfort"
   },
   "footer": {
-    "title": "Belfort Heritage of the IT Industry",
+    "title": "Bull & Punched-Card Museum",
     "navigation": "Navigation",
     "legal_heading": "Legal Notice",
     "legal": "Legal Notice",
@@ -49,7 +49,7 @@
   },
   "association": {
     "title": "The PB2I Association",
-    "intro_p1": "Our active group is made up of dedicated volunteers and a number of supporters, within the Patrimoine Belfortain de l'Industrie Informatique. Most of our activity is devoted to keeping the restored machines in working order, developing demonstrations and presenting our industrial heritage.",
+    "intro_p1": "Our active group is made up of dedicated volunteers and a number of supporters, within the Musée Bull et de la Mécanographie. Most of our activity is devoted to keeping the restored machines in working order, developing demonstrations and presenting our industrial heritage.",
     "intro_p2": "We have:",
     "intro_li1": "A punched-card workshop from the 1950s, on permanent display in our premises and run by several technicians.",
     "intro_li2": "An extensive archive of company documentation.",
@@ -121,7 +121,7 @@
     "verite_title": "1992-1993<br>The moment of truth for the F.E.B. delegation in Belfort",
     "verite_p1": "After the untimely passing of the pioneers, followed by the closure of “BULL Périphériques”, a renewed team took up the challenge. This new start was marked by a major two-week exhibition in a historic building in the city of Belfort. The event, which received the support of the local authorities, of BULL and its subsidiaries, and of our friends from the F.E.B. in Paris, was warmly received by the public and by the teaching community in particular, as nearly 2,000 primary and secondary school pupils took part in visits organised for them. (Belfort, March / April 1993)",
     "verite_p2": "Another milestone of that period: we moved from what had been a static form of restoration to a dynamic one, so as to be able to present the machines in working order. New ambitions, new challenges… Since then, our loyal, motivated, close-knit and skilled team has persevered in its mission, restoring many punched-card machines from the 1940s, 1950s and 1960s.",
-    "verite_p3": "In 2012, Belfort was compelled to leave the FEB and a new independent association was created under the name PATRIMOINE BELFORTAIN DE L'INDUSTRIE INFORMATIQUE (PB2I).<br>This had no bearing on PB2I's role, which remained identical to that of the former FEB-FRANCHE COMTE delegation.",
+    "verite_p3": "In 2012, Belfort was compelled to leave the FEB and a new independent association was created under the name MUSÉE BULL ET DE LA MÉCANOGRAPHIE (PB2I).<br>This had no bearing on PB2I's role, which remained identical to that of the former FEB-FRANCHE COMTE delegation.",
     "livre_label": "Book",
     "livre_title": "The saga of Bull in Belfort",
     "livre_desc": "Discover the full story of Bull's presence in Belfort — the people and the machines that shaped the industrial computing heritage of our region.",
@@ -155,7 +155,7 @@
   "legal": {
     "title": "Legal Notice",
     "s1_title": "1. Website publisher",
-    "s1_p1": "This website is published by the association <strong>PB2I (Patrimoine Belfortain de l'Industrie Informatique)</strong>.",
+    "s1_p1": "This website is published by the association <strong>PB2I (Musée Bull et de la Mécanographie)</strong>.",
     "s1_addr": "<strong>Address:</strong> Techn'hom 2 – Bâtiment 9, 5 rue Jacqueline AURIOL, 90000 BELFORT",
     "s1_president": "<strong>President:</strong> Yves MOUGEY",
     "s1_contact": "<strong>Contact:</strong> <a href=\"mailto:pb2i.belfort@gmail.com\" class=\"text-primary hover:underline\">pb2i.belfort@gmail.com</a>",
@@ -170,8 +170,8 @@
     "s4_cookies": "<strong>Cookies:</strong> This site does not use tracking or advertising cookies. Technical cookies essential to navigation may be placed."
   },
   "hero": {
-    "title": "Belfort Heritage of the IT Industry",
-    "description": "<p>Welcome to the website of the Association \"Belfort Heritage of the IT Industry\" - PB2I.<br>The association invites you to discover a unique industrial history right where it developed.<br>From 1960 to 1992, Belfort was home to a rare technological adventure.</p><p>Drawing on skills already present in the region (textiles, metallurgy, mechanics), Compagnie des Machines Bull established itself and first developed punched-card tabulating machines, ancestors of modern computing, followed by peripherals (printers and storage units), all the way to central processing units (desktop computers).</p><p>Come discover the only punched-card workshop still operating in France, along with a strong culture of enterprise and innovation that characterized the Belfort plant, shared with passion and enthusiasm by our active members.</p>",
+    "title": "Bull & Punched-Card Museum",
+    "description": "<p>Welcome to the website of the Association \"Bull & Punched-Card Museum\" - PB2I.<br>The association invites you to discover a unique industrial history right where it developed.<br>From 1960 to 1992, Belfort was home to a rare technological adventure.</p><p>Drawing on skills already present in the region (textiles, metallurgy, mechanics), Compagnie des Machines Bull established itself and first developed punched-card tabulating machines, ancestors of modern computing, followed by peripherals (printers and storage units), all the way to central processing units (desktop computers).</p><p>Come discover the only punched-card workshop still operating in France, along with a strong culture of enterprise and innovation that characterized the Belfort plant, shared with passion and enthusiasm by our active members.</p>",
     "cta_visit": "Visit the museum",
     "cta_more": "Learn more",
     "photo_caption_1": "Punched-card data processing workshop",
@@ -189,7 +189,7 @@
   },
   "whoarewe": {
     "title_section": "Who are we?",
-    "body": "<p>Our active group is made up of dedicated volunteers and a few supporters, within the Belfort Heritage of the IT Industry association. Our activity focuses on keeping the restored machines in operational condition, giving active and interactive demonstrations, and presenting our industrial heritage.</p><p>On our premises, we have a fully functional 1950s punched-card data processing workshop, a permanent exhibition of printing and storage peripherals, a working collection of computers from the 1960s to the 1980s, as well as an extensive archive of company documentation (technical documents, photos, advertisements, press articles, etc.).</p>",
+    "body": "<p>Our active group is made up of dedicated volunteers and a few supporters, within the Bull & Punched-Card Museum association. Our activity focuses on keeping the restored machines in operational condition, giving active and interactive demonstrations, and presenting our industrial heritage.</p><p>On our premises, we have a fully functional 1950s punched-card data processing workshop, a permanent exhibition of printing and storage peripherals, a working collection of computers from the 1960s to the 1980s, as well as an extensive archive of company documentation (technical documents, photos, advertisements, press articles, etc.).</p>",
     "cta": "Discover the association"
   },
   "news": {
@@ -351,28 +351,28 @@
   },
   "meta": {
     "index": {
-      "title": "PB2I — Belfort Heritage of the IT Industry",
-      "description": "Belfort Heritage of the IT Industry — An association dedicated to preserving Belfort's industrial computing heritage."
+      "title": "PB2I — Bull & Punched-Card Museum",
+      "description": "Bull & Punched-Card Museum — An association dedicated to preserving Belfort's industrial computing heritage."
     },
     "histoire": {
-      "title": "Our History — PB2I, Belfort Heritage of the IT Industry",
+      "title": "Our History — PB2I, Bull & Punched-Card Museum",
       "description": "Our History — PB2I retraces the Bull saga in Belfort since 1985, the founding of the Fédération des Équipes Bull and the birth of PB2I in 2012."
     },
     "missions": {
-      "title": "Our Missions — PB2I, Belfort Heritage of the IT Industry",
+      "title": "Our Missions — PB2I, Bull & Punched-Card Museum",
       "description": "Our Missions — The PB2I association preserves and promotes Belfort's industrial computing heritage through demonstrations, exhibitions and educational activities."
     },
     "association": {
-      "title": "The PB2I Association — Belfort Heritage of the IT Industry",
+      "title": "The PB2I Association — Bull & Punched-Card Museum",
       "description": "The PB2I association — who we are, our ambitions, our structure and our projects to preserve Belfort's computing heritage."
     },
     "actualites": {
       "title": "News — PB2I",
-      "description": "News from the PB2I association — the latest articles and updates from the Belfort Heritage of the IT Industry."
+      "description": "News from the PB2I association — the latest articles and updates from the Bull & Punched-Card Museum."
     },
     "article": {
       "title": "Article — PB2I",
-      "description": "News from PB2I — Belfort Heritage of the IT Industry."
+      "description": "News from PB2I — Bull & Punched-Card Museum."
     },
     "contact": {
       "title": "Contact — PB2I",
@@ -380,7 +380,7 @@
     },
     "legal": {
       "title": "Legal Notice — PB2I",
-      "description": "Legal notice and privacy policy of the PB2I association — Belfort Heritage of the IT Industry."
+      "description": "Legal notice and privacy policy of the PB2I association — Bull & Punched-Card Museum."
     },
     "mecanographie": {
       "title": "Mechanical DP — PB2I Collections",

@@ -70,7 +70,7 @@ async function loadArticle() {
       author: { '@type': 'Organization', name: article.author || 'PB2I' },
       publisher: {
         '@type': 'Organization',
-        name: 'PB2I — Patrimoine Belfortain de l\'Industrie Informatique',
+        name: 'PB2I — Musée Bull et de la Mécanographie',
         logo: { '@type': 'ImageObject', url: 'https://pb2i-belfort.fr/assets/logo.webp' }
       },
       mainEntityOfPage: { '@type': 'WebPage', '@id': `https://pb2i-belfort.fr/article.html?id=${encodeURIComponent(article.id)}` }

@@ -29,7 +29,7 @@
     "logo_alt": "PB2I-Logo — Löwe von Belfort"
   },
   "footer": {
-    "title": "Belforter Erbe der Informationsindustrie",
+    "title": "Bull- und Lochkartenmuseum",
     "navigation": "Navigation",
     "legal_heading": "Rechtliches",
     "legal": "Impressum",
@@ -49,7 +49,7 @@
   },
   "association": {
     "title": "Der Verein PB2I",
-    "intro_p1": "Unsere aktive Gruppe besteht aus engagierten Ehrenamtlichen und einigen Unterstützern im Rahmen des Patrimoine Belfortain de l'Industrie Informatique. Der Schwerpunkt unserer Tätigkeit liegt auf der Instandhaltung der restaurierten Maschinen, der Entwicklung von Vorführungen und der Präsentation unseres industriellen Erbes.",
+    "intro_p1": "Unsere aktive Gruppe besteht aus engagierten Ehrenamtlichen und einigen Unterstützern im Rahmen des Musée Bull et de la Mécanographie. Der Schwerpunkt unserer Tätigkeit liegt auf der Instandhaltung der restaurierten Maschinen, der Entwicklung von Vorführungen und der Präsentation unseres industriellen Erbes.",
     "intro_p2": "Wir verfügen über:",
     "intro_li1": "Eine Lochkartenwerkstatt aus den 1950er Jahren, dauerhaft in unseren Räumen ausgestellt und von mehreren Technikern betreut.",
     "intro_li2": "Ein umfangreiches Archiv an Unternehmensdokumentation.",
@@ -121,7 +121,7 @@
     "verite_title": "1992-1993<br>Die Stunde der Wahrheit für die F.E.B.-Delegation Belfort",
     "verite_p1": "Nach dem frühen Tod der Pioniere und der Schließung von „BULL Périphériques“ nahm ein erneuertes Team die Herausforderung an. Dieser Neubeginn wurde durch eine große zweiwöchige Ausstellung in einem historischen Gebäude der Stadt Belfort markiert. Die Veranstaltung, die von den Gebietskörperschaften, von BULL und seinen Tochtergesellschaften sowie von unseren Freunden der F.E.B. in Paris unterstützt wurde, fand großen Anklang beim Publikum und insbesondere in der Lehrerschaft: Nahezu 2.000 Schülerinnen und Schüler der Primar- und Sekundarstufe nahmen an eigens für sie organisierten Besuchen teil. (Belfort, März / April 1993)",
     "verite_p2": "Ein weiterer Meilenstein dieser Zeit: Wir gingen von einer bis dahin statischen zu einer dynamischen Restaurierung über, um die Maschinen im Betrieb vorführen zu können. Neue Ambitionen, neue Herausforderungen … Seitdem hat unser treues, motiviertes, eingeschworenes und kompetentes Team seine Aufgabe beharrlich fortgesetzt und zahlreiche Lochkartenmaschinen aus den 1940er, 1950er und 1960er Jahren restauriert.",
-    "verite_p3": "2012 musste Belfort die FEB verlassen, und unter dem Namen PATRIMOINE BELFORTAIN DE L'INDUSTRIE INFORMATIQUE (PB2I) wurde ein neuer, eigenständiger Verein gegründet.<br>Dies hatte keine Auswirkungen auf die Rolle von PB2I, die mit jener der ehemaligen Delegation FEB-FRANCHE COMTE identisch blieb.",
+    "verite_p3": "2012 musste Belfort die FEB verlassen, und unter dem Namen MUSÉE BULL ET DE LA MÉCANOGRAPHIE (PB2I) wurde ein neuer, eigenständiger Verein gegründet.<br>Dies hatte keine Auswirkungen auf die Rolle von PB2I, die mit jener der ehemaligen Delegation FEB-FRANCHE COMTE identisch blieb.",
     "livre_label": "Buch",
     "livre_title": "Die Saga von Bull in Belfort",
     "livre_desc": "Entdecken Sie die ganze Geschichte der Präsenz von Bull in Belfort — der Menschen und Maschinen, die das industrielle Informatik-Erbe unserer Region geprägt haben.",
@@ -155,7 +155,7 @@
   "legal": {
     "title": "Impressum",
     "s1_title": "1. Herausgeber der Website",
-    "s1_p1": "Diese Website wird herausgegeben vom Verein <strong>PB2I (Patrimoine Belfortain de l'Industrie Informatique)</strong>.",
+    "s1_p1": "Diese Website wird herausgegeben vom Verein <strong>PB2I (Musée Bull et de la Mécanographie)</strong>.",
     "s1_addr": "<strong>Adresse:</strong> Techn'hom 2 – Bâtiment 9, 5 rue Jacqueline AURIOL, 90000 BELFORT",
     "s1_president": "<strong>Präsident:</strong> Yves MOUGEY",
     "s1_contact": "<strong>Kontakt:</strong> <a href=\"mailto:pb2i.belfort@gmail.com\" class=\"text-primary hover:underline\">pb2i.belfort@gmail.com</a>",
@@ -170,8 +170,8 @@
     "s4_cookies": "<strong>Cookies:</strong> Diese Website verwendet keine Tracking- oder Werbe-Cookies. Für die Navigation unverzichtbare technische Cookies können gesetzt werden."
   },
   "hero": {
-    "title": "Belforter Erbe der IT-Industrie",
-    "description": "<p>Willkommen auf der Website des Vereins „Belforter Erbe der IT-Industrie“ - PB2I.<br>Der Verein lädt Sie ein, eine einzigartige Industriegeschichte am Ort ihrer Entstehung zu entdecken.<br>Von 1960 bis 1992 erlebte Belfort ein außergewöhnliches technologisches Abenteuer.</p><p>Aufbauend auf dem bereits in der Region vorhandenen Fachwissen (Textil, Metallurgie, Mechanik) ließ sich die Compagnie des Machines Bull nieder und entwickelte zunächst Tabelliermaschinen – die Vorläufer unserer heutigen Informationstechnik –, später Peripheriegeräte (Drucker und Speichereinheiten) bis hin zu Zentraleinheiten (Desktop-Computern).</p><p>Entdecken Sie die einzige noch funktionsfähige Tabellierwerkstatt in Frankreich sowie eine starke Unternehmens- und Innovationskultur, die das Werk in Belfort auszeichnete und die unsere aktiven Mitglieder mit Leidenschaft und Begeisterung vermitteln.</p>",
+    "title": "Bull- und Lochkartenmuseum",
+    "description": "<p>Willkommen auf der Website des Vereins „Bull- und Lochkartenmuseum“ - PB2I.<br>Der Verein lädt Sie ein, eine einzigartige Industriegeschichte am Ort ihrer Entstehung zu entdecken.<br>Von 1960 bis 1992 erlebte Belfort ein außergewöhnliches technologisches Abenteuer.</p><p>Aufbauend auf dem bereits in der Region vorhandenen Fachwissen (Textil, Metallurgie, Mechanik) ließ sich die Compagnie des Machines Bull nieder und entwickelte zunächst Tabelliermaschinen – die Vorläufer unserer heutigen Informationstechnik –, später Peripheriegeräte (Drucker und Speichereinheiten) bis hin zu Zentraleinheiten (Desktop-Computern).</p><p>Entdecken Sie die einzige noch funktionsfähige Tabellierwerkstatt in Frankreich sowie eine starke Unternehmens- und Innovationskultur, die das Werk in Belfort auszeichnete und die unsere aktiven Mitglieder mit Leidenschaft und Begeisterung vermitteln.</p>",
     "cta_visit": "Das Museum besuchen",
     "cta_more": "Mehr erfahren",
     "photo_caption_1": "Lochkarten-Maschinensaal",
@@ -189,7 +189,7 @@
   },
   "whoarewe": {
     "title_section": "Wer sind wir?",
-    "body": "<p>Unsere aktive Gruppe besteht aus engagierten Ehrenamtlichen und einigen Unterstützern im Verein Patrimoine Belfortain de l'Industrie Informatique. Unsere Tätigkeit konzentriert sich darauf, die restaurierten Maschinen betriebsbereit zu halten, aktive und interaktive Vorführungen zu geben und unser industrielles Erbe zu präsentieren.</p><p>In unseren Räumen verfügen wir über einen voll funktionsfähigen Lochkarten-Maschinensaal aus den 1950er Jahren, eine Dauerausstellung von Druck- und Speicherperipheriegeräten, eine betriebsfähige Sammlung von Computern aus den 1960er bis 1980er Jahren sowie über ein umfangreiches Archiv an Unternehmensdokumentation (technische Dokumente, Fotos, Werbeanzeigen, Presseartikel usw.).</p>",
+    "body": "<p>Unsere aktive Gruppe besteht aus engagierten Ehrenamtlichen und einigen Unterstützern im Verein Musée Bull et de la Mécanographie. Unsere Tätigkeit konzentriert sich darauf, die restaurierten Maschinen betriebsbereit zu halten, aktive und interaktive Vorführungen zu geben und unser industrielles Erbe zu präsentieren.</p><p>In unseren Räumen verfügen wir über einen voll funktionsfähigen Lochkarten-Maschinensaal aus den 1950er Jahren, eine Dauerausstellung von Druck- und Speicherperipheriegeräten, eine betriebsfähige Sammlung von Computern aus den 1960er bis 1980er Jahren sowie über ein umfangreiches Archiv an Unternehmensdokumentation (technische Dokumente, Fotos, Werbeanzeigen, Presseartikel usw.).</p>",
     "cta": "Den Verein entdecken"
   },
   "news": {
@@ -351,28 +351,28 @@
   },
   "meta": {
     "index": {
-      "title": "PB2I — Belforter Erbe der IT-Industrie",
-      "description": "Belforter Erbe der IT-Industrie — Ein Verein zur Bewahrung des industriellen Informatikerbes von Belfort."
+      "title": "PB2I — Bull- und Lochkartenmuseum",
+      "description": "Bull- und Lochkartenmuseum — Ein Verein zur Bewahrung des industriellen Informatikerbes von Belfort."
     },
     "histoire": {
-      "title": "Unsere Geschichte — PB2I, Belforter Erbe der IT-Industrie",
+      "title": "Unsere Geschichte — PB2I, Bull- und Lochkartenmuseum",
       "description": "Unsere Geschichte — PB2I zeichnet die Bull-Saga in Belfort seit 1985 nach, die Gründung der Fédération des Équipes Bull und die Entstehung von PB2I im Jahr 2012."
     },
     "missions": {
-      "title": "Unsere Missionen — PB2I, Belforter Erbe der IT-Industrie",
+      "title": "Unsere Missionen — PB2I, Bull- und Lochkartenmuseum",
       "description": "Unsere Missionen — Der Verein PB2I bewahrt und vermittelt das industrielle Informatikerbe von Belfort durch Vorführungen, Ausstellungen und Bildungsangebote."
     },
     "association": {
-      "title": "Der Verein PB2I — Belforter Erbe der IT-Industrie",
+      "title": "Der Verein PB2I — Bull- und Lochkartenmuseum",
       "description": "Der Verein PB2I — wer wir sind, unsere Ziele, unsere Struktur und unsere Projekte zur Bewahrung des Informatikerbes von Belfort."
     },
     "actualites": {
       "title": "Aktuelles — PB2I",
-      "description": "Neuigkeiten des Vereins PB2I — die neuesten Artikel und Meldungen des Belforter Erbes der IT-Industrie."
+      "description": "Neuigkeiten des Vereins PB2I — die neuesten Artikel und Meldungen des Bull- und Lochkartenmuseums."
     },
     "article": {
       "title": "Artikel — PB2I",
-      "description": "Aktuelles von PB2I — Belforter Erbe der IT-Industrie."
+      "description": "Aktuelles von PB2I — Bull- und Lochkartenmuseum."
     },
     "contact": {
       "title": "Kontakt — PB2I",
@@ -380,7 +380,7 @@
     },
     "legal": {
       "title": "Impressum — PB2I",
-      "description": "Impressum und Datenschutzerklärung des Vereins PB2I — Belforter Erbe der IT-Industrie."
+      "description": "Impressum und Datenschutzerklärung des Vereins PB2I — Bull- und Lochkartenmuseum."
     },
     "mecanographie": {
       "title": "Mechanographie — PB2I-Sammlungen",
