@@ -21,10 +21,11 @@ export function formatArticleDate(isoStr, lang = 'fr') {
 
 export function createArticleCard(article, index, baseUrl, lang = 'fr') {
   const authorInitials = article.author.split(' ').map(n => n[0]).join('').slice(0,2)
+  const isBrandThumb = /og-image\.webp$/i.test(article.thumbnail)
   return `
     <a href="${baseUrl}article.html?id=${article.id}" class="card-article no-underline h-full" data-fade style="animation-delay:${index * 60}ms">
-      <div class="card-article-img-wrap">
-        <img src="${baseUrl}${article.thumbnail.replace(/^\//, '')}" alt="" class="card-article-img" loading="lazy"
+      <div class="card-article-img-wrap${isBrandThumb ? ' bg-[#77b3ab]' : ''}">
+        <img src="${baseUrl}${article.thumbnail.replace(/^\//, '')}" alt="" class="${isBrandThumb ? 'card-article-img-contain' : 'card-article-img'}" loading="lazy"
           onerror="this.src='${baseUrl}assets/images/placeholder.svg'">
       </div>
       <div class="flex flex-col flex-1 p-5 gap-3">
