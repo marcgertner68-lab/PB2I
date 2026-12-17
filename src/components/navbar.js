@@ -102,7 +102,7 @@ export function createNavbar(activePage = '') {
 
     <!-- Logo -->
     <div class="flex items-center justify-center lg:justify-start w-full lg:w-auto gap-3 flex-shrink-0">
-      <a href="${BASE_URL}index.html" class="flex items-center gap-2 lg:gap-3">
+      <a href="${BASE_URL}" class="flex items-center gap-2 lg:gap-3">
         <img id="navbar-logo" src="${logoUrl}" alt="${t('navbar.logo_alt', 'Logo PB2I — Lion de Belfort')}" class="h-8 lg:h-12 w-auto object-contain" onerror="this.style.display='none'">
         <span class="font-heading font-extrabold text-body text-xl lg:text-sm leading-tight">PB2I</span>
       </a>

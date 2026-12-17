@@ -20,7 +20,7 @@ export function createFooter() {
   const museeLink = links.find(l => l.key === 'musee')
 
   const renderedLinks = [
-    `<a href="${BASE_URL}index.html" class="text-xs text-body/80 hover:text-black transition-colors">${t('navbar.home')}</a>`,
+    `<a href="${BASE_URL}" class="text-xs text-body/80 hover:text-black transition-colors">${t('navbar.home')}</a>`,
     ...mainLinks.map(l => `<a href="${l.href}" class="text-xs text-body/80 hover:text-black transition-colors">${l.label}</a>`)
   ].join('')
 

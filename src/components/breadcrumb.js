@@ -8,7 +8,7 @@ const BASE_URL = import.meta.env.BASE_URL || '/'
 const SITE_ORIGIN = 'https://pb2i-belfort.fr'
 
 function getTrail(activePage) {
-  const home = { label: t('navbar.home', 'Accueil'), href: `${BASE_URL}index.html`, absUrl: `${SITE_ORIGIN}/` }
+  const home = { label: t('navbar.home', 'Accueil'), href: `${BASE_URL}`, absUrl: `${SITE_ORIGIN}/` }
   const assoc = { label: t('navbar.association', "L'association"), href: `${BASE_URL}association.html`, absUrl: `${SITE_ORIGIN}/association.html` }
   const tech = { label: t('navbar.technologies', 'Technologies'), href: `${BASE_URL}collections/musee.html`, absUrl: `${SITE_ORIGIN}/collections/musee.html` }
   const news = { label: t('navbar.actualites', 'Actualités'), href: `${BASE_URL}actualites.html`, absUrl: `${SITE_ORIGIN}/actualites.html` }
